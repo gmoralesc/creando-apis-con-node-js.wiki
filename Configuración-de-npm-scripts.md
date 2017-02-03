@@ -61,11 +61,11 @@ Para listar todas las tareas que se pueden ejecutar con _npm_
 npm run
 ```
 
-Normalmente todos los proyectos que utilicen _npm_ como administrador de paquetes y dependencias (Node JS y Front End) utilizan la siguiente convención cada vez que se descarga un proyecto
+## Convenciones en proyecto que incluyen npm
+
+Normalmente todos los proyectos que utilicen _npm_ como administrador de paquetes y dependencias (incluye no solo proyectos en Node JS también incluye proyectos de Front End con javascript) utiliza la siguiente convención cada vez que se descarga o clona un proyecto:
 
 1. ```npm install```
 2. ```npm start```
 
-Y si desea ejecutar las pruebas
-
-* ```npm test```
+Y si desea ejecutar las pruebas ```npm test```
