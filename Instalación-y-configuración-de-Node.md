@@ -1,8 +1,8 @@
-El procedimiento normal para instalar _Node JS_ es visitar su [página oficial](https://nodejs.org/), seleccionar el sistema operativo y seguir las instrucciones instalar, esto funcionaría siempre y cuando fueramos a utilizar una sola versión de _Node JS_ para todos los proyectos, pero lo mas probable es que se necesiten diferentes versiones de _Node JS_ para los diferentes proyectos que se puedan trabajar, por lo cual se recomienda instalar un administrador de versiones de _Node JS_.
+El procedimiento normal para instalar _Node JS_ es visitar su [página oficial](https://nodejs.org/), seleccionar el sistema operativo y seguir las instrucciones de instalación, esto funcionaría siempre y cuando fueramos a utilizar una sola versión de _Node JS_ para todos los proyectos, pero lo mas probable es no sea el caso, por lo cual se recomienda instalar un administrador de versiones de _Node JS_.
 
-> No es necesario desinstalar la versión de _Node JS_ instalada en el sistema, si fuese el caso.
+> No es necesario desinstalar la versión de _Node JS_ instalada en el sistema para utilizar el administrador de versiones.
 
-## Instalar y administrar diferentes versiones de Node
+## Instalar administrador de versiones de _Node JS_
 
 _nvm_ (Node Version Manager) es una utilidad que nos permite instalar diferentes versiones de _Node JS_ en el sistema, brindando así la facilidad de intercambiar entre diferentes versiones para trabajar con la versión que cada proyecto necesite y a su vez tener instalados diferentes versiones de paquetes asociados a cada versión de _Node JS_. Existen diferentes formas de instalar _nvm_, mas información en la página oficial del proyecto de [nvm](https://github.com/creationix/nvm).  
 
@@ -42,7 +42,7 @@ nvm -v
 Mas información sobre el proceso  y problemas asociados a la instalación:
 * [nvm](https://github.com/creationix/nvm).
 
-### Instalar versión estable, anterior y por defecto de _Node JS_
+## Instalar versión estable, anterior y por defecto de _Node JS_
 
 Una vez instalado _nvm_ ejecutamos el siguiente comando para instalar la versión estable de _Node JS_:
 ```
@@ -93,3 +93,5 @@ Para seleccionar una versión como predeterminada cada vez que se inicie la term
 ```
 nvm use 6
 ```
+
+Inclusive es posible definir una versión de _Node JS_ para cada proyecto, creando en la raíz del directorio un archivo llamado ```.nvmrc``` y su contenido es el número de la versión de _Node JS_ que se desea utilizar, así mediante la terminal se ingrese al directorio _nvm_ automaticamente seleccionará la versión requerida para el proyecto.
