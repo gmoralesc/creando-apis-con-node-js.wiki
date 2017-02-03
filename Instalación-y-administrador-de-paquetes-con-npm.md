@@ -100,8 +100,29 @@ Este archivo es muy importante, pues será el manifesto de nuestra aplicación. 
 npm install -S moment 
 ```
 
-nomenclatura de versiones de paquetes (semver)
+Si observamos el archivo ```package.json``` se ha añadido la siguiente sección:
 
-npm install -D rimraf
+```text
+"dependencies": {
+  "moment": "^2.17.1"
+}
+```
 
-simple small program using without using modules
+Indicado el listado de dependencias de nuestro proyecto y la versión instalada de cada paquete. Si otra persona copiara este proyecto e instalará las dependencias con ```npm install``` tendría la versión minima de moment equivalente a 2.17.1, el carácter (^) al inicio significa que puede instalar cualquier _upgrade_ o _patch_ de la versión 2, pero no instalará el _mayor  release_ 3 en otras palabras 2.17.1 <= x < 3.0.0. Esta nomenclatura es llamada node-semver y permite establecer que versiones pueden instalarse para el proyecto.
+
+Mas información de la librería semver:
+* [semver](https://github.com/npm/node-semver)
+
+Existen paquetes que no son dependencias pero son necesarias en el entorno local de desarrollo, para incluirlas en nuestro manifesto se incluye la bandera ```-D```
+
+npm i -D colors
+
+> Muchos comandos de _npm_ tienen accesos directos, en el comando anterior se utilizó la abreviación del comando _install_ por la letra _i_
+
+Si observamos nuevamente el archivo ```package.json```, está incluida una nueva sección para las paquetes que se van a utilizar en el entorno de desarrollo, esta es la manera como _npm_ distingue las dependencias necesarias a instalar en ambientes de producción 
+
+```text
+"devDependencies": {
+  "colors": "^1.1.2"
+}
+```
