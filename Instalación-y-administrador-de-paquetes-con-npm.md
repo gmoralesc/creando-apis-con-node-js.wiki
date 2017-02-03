@@ -3,7 +3,8 @@ Una vez instalado _Node JS_ el ejecutable de _npm_ queda también instalado en e
 npm --version
 ```
 
-----Draft----
+----DRAFT----
+
 npm install moment
 
 node_modules folder
