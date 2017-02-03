@@ -1,6 +1,7 @@
 El procedimiento normal para instalar _Node JS_ es visitar su [página oficial](https://nodejs.org/), seleccionar el sistema operativo y seguir las instrucciones de instalación, esto funcionaría siempre y cuando fueramos a utilizar una sola versión de _Node JS_ para todos los proyectos, pero lo mas probable es no sea el caso, por lo cual se recomienda instalar un administrador de versiones de _Node JS_.
 
 > No es necesario desinstalar la versión de _Node JS_ instalada en el sistema para utilizar el administrador de versiones.
+> Los comandos pueden ejecutarse en cualquier directorio ya que las utilidades se instalarán en el sistema
 
 ## Instalar administrador de versiones de _Node JS_
 
