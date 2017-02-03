@@ -71,13 +71,37 @@ jshint app.js
 
 > Muchos paquetes globales son inclusive utilizados para crear muchos scripts de flujos de trabajo local en el sistema.
 
+Mas información de la librería moment:
+* [JSHint](https://www.npmjs.com/package/jshint)
+
 ## Inicializando un proyecto de _Node JS_
 
-create project directory
+Normalmente por cada proyecto de _Node JS_ se crea un directorio donde se crear e instalan todos los archivos y paquetes relacionados con este
+
+```
+mkdir greeting && cd greeting
+```
+
+## Información del proyecto y paquetes con el `package.json`
+
+Una manera efectiva de establecer la información del proyecto y administrar los archivos con sus respectivas versiones del proyecto es a través de _npm_ con el siguiente comando:
+
+```
 npm init
-package.json
+```
+
+El asistente permite configurar cada uno de los valores del proyecto, por el momento pasaremos al siguiente campo con la tecla enter y al final respondemos ```yes``` y la tecla enter para terminar el procedimiento inicial.
+
+El resultado es un archivo de texto llamado ```package.json``` el cual contiene toda la información introducida en el paso anterior, estos valores se pueden cambiar solamente guardando los cambios en el archivo.
+
+Este archivo es muy importante, pues será el manifesto de nuestra aplicación. Para instalar un paquete como dependencia en nuestro proyecto añadimos la bandera ```-S``` o ```--save```
+
+```
+npm install -S moment 
+```
+
 nomenclatura de versiones de paquetes (semver)
+
 npm install -D rimraf
-npm uninstall
 
 simple small program using without using modules
