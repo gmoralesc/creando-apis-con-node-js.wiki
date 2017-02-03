@@ -69,3 +69,18 @@ Normalmente todos los proyectos que utilicen _npm_ como administrador de paquete
 2. ```npm start```
 
 Y si desea ejecutar las pruebas ```npm test```
+
+## Pre y post _scripts_
+
+Es posible tomar partida de la convención de los _scripts_ de _npm_ para ejecutar otros scripts antes y después de cada _script_ por ejemplo:
+```
+"scripts": {
+  "postinstall": "npm test",
+  "prestart": "npm run lint",
+  "start": "node index.js",
+  "lint": "jshint **.js",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+```
+
+En el ejemplo anterior se especifica que luego de ejecutar ```npm install``` se ejecutarán automáticamente los comandos (no está limitado solo a ejecutar otros _scripts_) especificados en el _script_ ```postinstall``` y antes de ejecutar el _script_ ```npm start``` se ejecutarán automáticamente los comandos especificados en el _script_ ```prestart```.
