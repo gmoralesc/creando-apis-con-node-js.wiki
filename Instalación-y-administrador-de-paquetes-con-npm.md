@@ -127,3 +127,6 @@ Si observamos nuevamente el archivo ```package.json```, está incluida una nueva
   "colors": "^1.1.2"
 }
 ```
+
+Mas información de la librería colors:
+* [colors](https://github.com/Marak/colors.js)
