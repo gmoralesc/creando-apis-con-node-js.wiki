@@ -23,7 +23,7 @@ touch index.js
 Modificamos la sección de ```scripts``` del archivo ```package.json```
 ```
 "scripts": {
-  "start": "node index.js"
+  "start": "node index.js",
   "test": "echo \"Error: no test specified\" && exit 1"
 },
 ```
@@ -37,10 +37,35 @@ Ejecutará los comandos configurados en el _script_ que no es mas que ejecutar _
 
 ## _Scripts_ personalizados
 
-Es posible crear _scripts_ personalizados
+Es posible crear _scripts_ personalizados para ejecutar diferentes tipos de tareas, en la sección anterior instalamos el paquete global _jshint_, que comprueba la sintaxis de los archivos de javascript, agreguemos un _scripts_ personalizado que compruebe los archivos del proyecto
+```
+"scripts": {
+  "start": "node index.js",
+  "lint": "jshint **.js",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+```
 
-__DRAFT__
+Para ejecutar esta tarea personalizada esta vez añadimos el prefijo ```run```, pues no es una "build in script", es una _script_ personalizado. 
+```
+npm run lint
+```
 
-npm lint
+Algo muy importante es que el paquete de JSHint esta instalado de manera global y depende de este para poder ejecutar la tarea, se recomienda instalarlo de manera local en el proyecto para desarrollo:
+```
+npm i -D jshint
+```
+
+Para listar todas las tareas que se pueden ejecutar con _npm_
+```
 npm run
+```
 
+Normalmente todos los proyectos que utilicen _npm_ como administrador de paquetes y dependencias (Node JS y Front End) utilizan la siguiente convención cada vez que se descarga un proyecto
+
+1. ```npm install```
+2. ```npm start```
+
+Y si desea ejecutar las pruebas
+
+* ```npm test```
