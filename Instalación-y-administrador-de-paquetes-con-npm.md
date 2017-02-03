@@ -114,8 +114,9 @@ Mas información de la librería semver:
 * [semver](https://github.com/npm/node-semver)
 
 Existen paquetes que no son dependencias pero son necesarias en el entorno local de desarrollo, para incluirlas en nuestro manifesto se incluye la bandera ```-D```
-
+```
 npm i -D colors
+```
 
 > Muchos comandos de _npm_ tienen accesos directos, en el comando anterior se utilizó la abreviación del comando _install_ por la letra _i_
 
