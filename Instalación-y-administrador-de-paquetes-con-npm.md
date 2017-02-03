@@ -130,3 +130,16 @@ Si observamos nuevamente el archivo ```package.json```, está incluida una nueva
 
 Mas información de la librería colors:
 * [colors](https://github.com/Marak/colors.js)
+
+## Paquetes de npm y git
+
+Es muy importante tener en cuenta que si se está utilizando un sistema de control de versión como _Git_ se debe ignorar el directorio de ```node_modules``` pues este no contiene código fuente de las librerías y estas pueden variar dependendiendo la versión que se instale, por lo tanto en la raíz del directorio se crea un archivo llamado ```.gitignore``` y se coloca la siguiente línea:
+
+```
+node_modules/
+```
+
+
+Con lo anterior se establece que "los" directorios que cumplan con este patrón no serán incluidos en el repositorio de Git.
+
+> Aquí también se pueden incluir archivos como .DS_Store o Thumbs.db en el caso del sistema Windows
