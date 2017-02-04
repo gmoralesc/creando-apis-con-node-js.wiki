@@ -58,7 +58,7 @@ npm install -g jshint
 
 > Nótese que adicionalmente _npm_ creo un acceso directo de archivo ejecutable para ser utilizado en la terminal
 
-Modificamos nuestro programa para añadir el error intencional añadiendo esta linea al final del archivo
+Modificamos nuestro programa `app.js` para añadir el error intencional añadiendo esta linea al final del archivo
 
 ```
 var ups = ;
@@ -71,7 +71,7 @@ jshint app.js
 
 > Muchos paquetes globales son inclusive utilizados para crear muchos scripts de flujos de trabajo local en el sistema.
 
-Mas información de la librería moment:
+Mas información de la librería JSHint:
 * [JSHint](https://www.npmjs.com/package/jshint)
 
 ## Inicializando un proyecto de _Node JS_
