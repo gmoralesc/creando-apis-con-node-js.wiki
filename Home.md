@@ -1,4 +1,6 @@
-Introducción a Node JS
+## Introducción a Node JS
+
+### Configuración del ambiente de trabajo
 
 1. [Instalación y configuración de Node JS](Instalación-y-configuración-de-Node)
 2. [Instalación y administrador de paquetes con npm](Instalación-y-administrador-de-paquetes-con-npm)
