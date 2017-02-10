@@ -10,7 +10,7 @@ En ejemplo anterior utilizamos el comando `node` y le enviamos el argumento de `
 node
 ```
 
-Se pueden escribir expresiones como: `1+1` y presionar la tecla `(ENTER)` o expresiones como `"A" === "A"`, como su nombre lo dice
+Se pueden escribir expresiones como: `1+1` y presionar la tecla `(ENTER)` o expresiones como `"A" === "A"` y presionar la tecla `(ENTER)`, como su nombre lo dice:
 
 1. Lee la expresión
 2. Evaluá la expresión
@@ -44,3 +44,6 @@ En conclusión Node REPL es muy útil para probar funcionalidades de manera muy 
 
 Mas información acerca de Node REPL:
 * [Node REPL](https://nodejs.org/api/repl.html) 
+
+***
+Siguiente: [process](Process)
