@@ -9,6 +9,8 @@
 
 ### Node REPL and process
 
+5. [Utilizando Node REPL](Utilizando-Node-REPL)
+
 ### Modules and global
 
 ### Events
