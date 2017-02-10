@@ -16,3 +16,6 @@ Crear un programa que al momento de ejecutarse con el comando `npm start` y teni
   * [colors](https://github.com/Marak/colors.js)
 3. Configurar el _script_ inicial ```npm start```
 4. Utilizar la función `console.log()` para escribir por pantalla
+
+***
+Siguiente: [Utilizando Node REPL](Utilizando-Node-REPL)
