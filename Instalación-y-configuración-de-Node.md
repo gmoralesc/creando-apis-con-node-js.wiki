@@ -96,3 +96,6 @@ nvm use 6
 ```
 
 Inclusive es posible definir una versión de _Node JS_ para cada proyecto, creando en la raíz del directorio un archivo llamado ```.nvmrc``` y su contenido es el número de la versión de _Node JS_ que se desea utilizar, así mediante la terminal se ingrese al directorio _nvm_ automaticamente seleccionará la versión requerida para el proyecto.
+
+***
+Siguiente: [Instalación y administrador de paquetes con npm](Instalación-y-administrador-de-paquetes-con-npm)
