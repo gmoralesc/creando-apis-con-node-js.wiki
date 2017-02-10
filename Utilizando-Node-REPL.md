@@ -36,8 +36,8 @@ Todos los comandos listados a continuación son dentro de la línea de comandos 
 * La tecla `(TAB)` el cual muestra un listado de todas las funciones disponibles
 * El comando `.break` o `CTRL+C` permite añadir una nueva linea.
 * Para mayor comodidad se puede introducir el comando `.editor` para habilitar un editor en la línea de comando para crear con mayor facilidad el programa.
-* Una vez finalizamos la sesión todas las variables se pierden, pero se puede guardar en un archivo con el siguiente comando `.save _[nombre-de-archivo]_`.
-* De la misma manera se pueden cargar nuevamente con el comando `.load _[nombre-del-archivo]_`.
+* Una vez finalizamos la sesión todas las variables se pierden, pero se puede guardar en un archivo con el siguiente comando `.save [nombre-de-archivo]`.
+* De la misma manera se pueden cargar nuevamente con el comando `.load [nombre-del-archivo]`.
 * El listado de otros comandos están disponibles con el comando `.help`. 
 
 En conclusión Node REPL es muy útil para probar funcionalidades de manera muy rápida o inclusive depurar un programa.
