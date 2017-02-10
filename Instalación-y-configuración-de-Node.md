@@ -99,3 +99,4 @@ Inclusive es posible definir una versión de _Node JS_ para cada proyecto, crean
 
 ***
 Siguiente: [Instalación y administrador de paquetes con npm](Instalación-y-administrador-de-paquetes-con-npm)
+Inicio: [Tabla de contenido](Home)
