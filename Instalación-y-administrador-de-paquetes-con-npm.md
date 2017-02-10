@@ -158,3 +158,6 @@ node_modules/
 Con lo anterior se establece que "los" directorios que cumplan con este patrón no serán incluidos en el repositorio de Git.
 
 > Aquí también se pueden incluir archivos como .DS_Store o Thumbs.db en el caso del sistema Windows
+
+***
+Siguiente: [Configuración de npm scripts](Configuración-de-npm-scripts)
