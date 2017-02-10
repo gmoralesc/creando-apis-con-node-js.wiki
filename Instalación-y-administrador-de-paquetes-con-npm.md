@@ -74,15 +74,12 @@ jshint app.js
 Mas información de la librería JSHint:
 * [JSHint](https://www.npmjs.com/package/jshint)
 
-## Inicializando un proyecto de _Node JS_
+## Inicialización e información del proyecto
 
 Normalmente por cada proyecto de _Node JS_ se crea un directorio donde se crear e instalan todos los archivos y paquetes relacionados con este
-
 ```
 mkdir greeting && cd greeting
 ```
-
-## Información del proyecto y paquetes con el `package.json`
 
 Una manera efectiva de establecer la información del proyecto y administrar los archivos con sus respectivas versiones del proyecto es a través de _npm_ con el siguiente comando:
 
@@ -94,8 +91,26 @@ El asistente permite configurar cada uno de los valores del proyecto, por el mom
 
 El resultado es un archivo de texto llamado ```package.json``` el cual contiene toda la información introducida en el paso anterior, estos valores se pueden cambiar solamente guardando los cambios en el archivo.
 
-Este archivo es muy importante, pues será el manifesto de nuestra aplicación. Para instalar un paquete como dependencia en nuestro proyecto añadimos la bandera ```-S``` o ```--save```
+Es posible establecer valores por defecto para el ```npm init``` como:
+```
+npm set init.author.name "Gustavo Morales"
+npm set init.author.email "gustavo.morales@gmail.com"
+npm set init.author.url "https://github.com/gmoralesc"
+```
 
+Adicionalmente toda la información se puede guardar en un archivo llamado `.npmrc` en la raíz del directorio del usuario o en la del directorio del proyecto para ser mas especifico.
+
+Mas información acerca del archivo npmrc:
+* [npmrc](https://docs.npmjs.com/files/npmrc)
+
+Tambien es muy recomendable crear un archivo llamado `README.md` con la descripción del proyecto, pues repositorios en linea como github lo utilizan para mostrar la información del repositorio.
+
+Mas información acerca de la nomenclatura Markdown:
+* [Github Markdown](https://guides.github.com/features/mastering-markdown/)
+
+## Administración de paquetes con el archivo `package.json`
+
+El archivo `package.json` archivo es muy importante, pues será el manifesto de nuestra aplicación. Para instalar un paquete como dependencia en nuestro proyecto añadimos la bandera ```-S``` o ```--save```
 ```
 npm install -S moment 
 ```
