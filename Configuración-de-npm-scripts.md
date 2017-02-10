@@ -84,3 +84,6 @@ Es posible tomar partida de la convención de los _scripts_ de _npm_ para ejecut
 ```
 
 En el ejemplo anterior se especifica que luego de ejecutar ```npm install``` se ejecutarán automáticamente los comandos (no está limitado solo a ejecutar otros _scripts_) especificados en el _script_ ```postinstall``` y antes de ejecutar el _script_ ```npm start``` se ejecutarán automáticamente los comandos especificados en el _script_ ```prestart```.
+
+***
+Siguiente: [Ejercicio 1 - Greeting](Ejercicio-1---Greeting)
