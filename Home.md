@@ -32,21 +32,20 @@
 * Single Threaded Process Pros/Cons → Comparisons to other languages
 
 ### Node JS y ES6
+* Nodemon
 * ES6
+* Modularization → Single Responsibility Module pattern		
 * Setting up tools to run ES6/ES2005+ syntax + imports	
 
 ### Sección 3
 * Environment Variables / Hiding Secrets in Node.js Apps	
 * Debugging Node JS in chrome		
-		
-### Sección 4
-* Modularization → Single Responsibility Module pattern		
-		
-### Sección 5		
+				
+### Sección 4		
 * EventEmitter class / Prototype Extensions to EventEmitter 
 * Observer patterns	
 
-### Sección 6	
+### Sección 5	
 * File Manipulation		
 * Paths and FS Module		
 * Reading and wriying Sync vs Async files	
