@@ -18,3 +18,6 @@
 8. [Global objects](Global-objects)
 
 ### Events
+
+9. [Blocking vs Unblocking](Blocking vs Unblocking)
+10. [Event loop](Event loop)
