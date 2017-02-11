@@ -15,5 +15,6 @@
 ### Modules and global
 
 7. [Módulos](Módulos)
+8. [global](global)
 
 ### Events
