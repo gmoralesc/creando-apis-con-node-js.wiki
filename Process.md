@@ -20,9 +20,9 @@ _Node JS_ utiliza por defecto la librería V8 como "engine" de Javascript, V8 or
 Mas información acerca de V8:
 * [V8](https://developers.google.com/v8/)
 
-Una de las secciones más utilizadas del objeto _process_ es `process.env` que contiene información de todo el entorno, pero como habíamos mencionado _process_ es un objeto de Javascript por lo cual se puede almacenar información, como por ejemplo el puerto por defecto en que se ejecutara la aplicación.
+Una de las secciones más utilizadas del objeto _process_ es `process.env` que contiene información del entorno donde se esta ejcutando el proceso actual de node, pero como habíamos mencionado _process_ es un objeto de Javascript por lo cual también se puede almacenar información, como por ejemplo el puerto por defecto en que se ejecutara la aplicación.
 
-Lo interesante es que estas variables se pueden establecer en el sistema y no en el código fuente de la aplicación, brindado así la posibilidad de establecer información importante por ejemplo en un ambiente de producción.
+Lo interesante es que estas variables se pueden establecer en el sistema y no en el código fuente de la aplicación, brindado así la posibilidad de establecer información específica para cada entorno: desarrollo, pruebas, producción, etc.
 
 ```
 node
