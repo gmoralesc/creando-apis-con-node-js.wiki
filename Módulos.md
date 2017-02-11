@@ -77,14 +77,10 @@ Podemos observar diferentes cambios en este nuevo módulo:
 * No es necesario exportar todas las funciones o variables del módulo
 * Las funciones o variables que no se exporten no estarán disponibles cuando se importe el módulo
 
-> Una sintaxis equivale de `module.exports` para el módulo de `math.js` es:
+> Una sintaxis equivale de `module.exports` para el módulo de `math.js`, sin necesidad de utilizar el `module.exports`:
 ```
 exports.sum = function (x, y) {
   return x + y;
-}
-
-exports.sub = function (x, y) {
-  return x-y;
 }
 ```
 
