@@ -16,7 +16,7 @@
 
 7. [Módulos](Módulos)
 8. [Global objects](Global-objects)
-9. [Ejercicio 2 - Greeting modular](Ejercicio-2--Greeting-modular)
+9. [Ejercicio 2 - Greeting modular](Ejercicio-2---Greeting-modular)
 
 ### Events
 
