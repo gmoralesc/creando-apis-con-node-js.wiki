@@ -5,3 +5,6 @@ Existe un objeto global llamado de igual form `global` este objeto en particular
 Mas información acerca de los objetos globales:
 * [Global Objects](https://nodejs.org/api/globals.html)
 
+***
+Siguiente [Ejercicio 2 - Greeting modular](Ejercicio-2--Greeting-modular)
+
