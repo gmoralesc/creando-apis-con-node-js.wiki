@@ -22,12 +22,89 @@ var sum = require("./../utils/sum");
 
 Nótese que los archivos no tienen la extensión `.js`, la cual no es necesaria, el sistema asume que tienen esta extensión.
 
+Creemos un módulo simple, crear un archivo llamado `sum.js` y colocar el siguiente código:
+
+```
+function sum(x, y) {
+  return x+y;
+}
+
+module.exports = sum;
+```
+
+Este módulo contiene una función que recibe dos argumentos y devuelva la suma de estos, pero la palabra especial `module.exports` permite "publicar" ese función para que pueda ser utilizada fuera del módulo.
+
+A continuación se crea otro archivo llamado `app.js` en el mismo directorio de `sum.js`, para utilizar el módulo creado:
+```
+var sum = require("./sum");
+console.log( sum(40,2) );
+```
+
+Ejecutamos la aplicación:
+```
+node app.js
+```
+
+El módulo creado puede ser reutilizado, puede ser probado independiente del contexto donde se requiere y solo tiene una responsabilidad.
+
+Ahora un módulo no solamente puede tener una sola función, renombrar el archivo de `sum.js` por `math.js` y agregar el siguiente código:
+
+```
+var pi = 3.141593;
+
+function sum(x, y) {
+  return x + y;
+}
+
+function subtracion(x, y) {
+  return x-y;
+}
+
+function circleArea(r){
+  return pi*r*r;
+}
+
+module.exports = {
+  sum: sum,
+  sub: subtracion,
+  pi: pi
+};
+```
+
+Podemos observar diferentes cambios en este nuevo módulo:
+* Se pueden exportar funciones y variables
+* Es posible establecer un alias con que se exporta la función o variable
+* No es necesario exportar todas las funciones o variables del módulo
+* Las funciones o variables que no se exporten no estarán disponibles cuando se importe el módulo
+
+A continuación modificamos `app.js` para importar el nuevo módulo:
+
+```
+var mathFuncs = require("./math");
+
+console.log( mathFuncs.sum(40,2) );
+console.log( mathFuncs.sub(100,58) );
+console.log( mathFuncs.pi );
+```
+
+Nuevamente podemos observar varios cambios:
+* La variable que requiere el módulo no necesariamente se debe llamar igual que el módulo
+* La variable `mathFuncs` es un objeto con varias propiedades y funciones que se puede acceder mediante el "."
+
+Ejecutamos la aplicación:
+```
+node app.js
+```
+
+Se recomienda establecer una buena organización de directorios para organizar los módulos de la aplicación y se puede aprovechar la convención del archivo `index.js`, es decir si dentro del directorio de la aplicación tengo un directorio llamado `utils` y dentro un módulo llamado `index.js` se podría importar de la siguiente manera:
+
+```
+var utils = require("./utils");
+```
+
+Si no existe el archivo `utils.js` en el directorio actual del archivo que requiere el módulo, el sistema buscará un directorio llamado `utils` y dentro un módulo llamado `index.js`
 
 Mas información acerca:
 * [Node JS Modules](https://nodejs.org/docs/latest/api/modules.html)
 * [CommonJS](http://www.commonjs.org/)
 * [ES6 Modules](https://babeljs.io/learn-es2015/#ecmascript-2015-features-modules)
-
-
-
-
