@@ -6,5 +6,5 @@ Mas información acerca de los objetos globales:
 * [Global Objects](https://nodejs.org/api/globals.html)
 
 ***
-Siguiente [Ejercicio 2 - Greeting modular](Ejercicio-2--Greeting-modular)
+Siguiente [Ejercicio 2 - Greeting modular](Ejercicio-2---Greeting-modular)
 
