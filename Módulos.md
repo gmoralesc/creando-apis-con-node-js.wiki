@@ -115,3 +115,6 @@ Mas información acerca:
 * [Node JS Modules](https://nodejs.org/docs/latest/api/modules.html)
 * [CommonJS](http://www.commonjs.org/)
 * [ES6 Modules](https://babeljs.io/learn-es2015/#ecmascript-2015-features-modules)
+
+***
+Siguiente: [Global objects](Global-objects)
