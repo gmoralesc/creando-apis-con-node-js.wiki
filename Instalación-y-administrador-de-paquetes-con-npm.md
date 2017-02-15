@@ -36,7 +36,7 @@ npm uninstall chalk
 ## Utilizar paquetes 
 
 Ubicados en el directorio donde creamos un archivo llamado ```app.js``` con el siguiente texto:
-```
+```javascript
 var moment = require("moment");
 console.log( moment().format("LLLL") );
 ```
@@ -122,7 +122,7 @@ npm install -S moment
 
 Si observamos el archivo ```package.json``` se ha añadido la siguiente sección:
 
-```text
+```json
 "dependencies": {
   "moment": "^2.17.1"
 }
@@ -142,7 +142,7 @@ npm i -D colors
 
 Si observamos nuevamente el archivo ```package.json```, está incluida una nueva sección para las paquetes que se van a utilizar en el entorno de desarrollo, esta es la manera como _npm_ distingue las dependencias necesarias a instalar en ambientes de producción 
 
-```text
+```json
 "devDependencies": {
   "colors": "^1.1.2"
 }
