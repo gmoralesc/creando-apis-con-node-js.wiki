@@ -1,6 +1,6 @@
 Muchas veces repetimos una y otra vez el mismo comando en la terminal, estas tareas repetitivas se pueden automatizar para agilizar el trabajo y npm lo hace a través de los _scripts_, si observamos nuevamente el contenido del archivo ```package.json``` podemos observar la siguiente sección:
 
-```
+```json
 "scripts": {
   "test": "echo \"Error: no test specified\" && exit 1"
 },
@@ -21,7 +21,7 @@ touch index.js
 ```
 
 Modificamos la sección de ```scripts``` del archivo ```package.json```
-```
+```json
 "scripts": {
   "start": "node index.js",
   "test": "echo \"Error: no test specified\" && exit 1"
@@ -38,7 +38,7 @@ Ejecutará los comandos configurados en el _script_ que no es mas que ejecutar _
 ## _Scripts_ personalizados
 
 Es posible crear _scripts_ personalizados para ejecutar diferentes tipos de tareas, en la sección anterior instalamos el paquete global _jshint_, que comprueba la sintaxis de los archivos de javascript, agreguemos un _scripts_ personalizado que compruebe los archivos del proyecto
-```
+```json
 "scripts": {
   "start": "node index.js",
   "lint": "jshint **.js",
@@ -73,7 +73,7 @@ Y si desea ejecutar las pruebas ```npm test```
 ## Pre y post _scripts_
 
 Es posible tomar partida de la convención de los _scripts_ de _npm_ para ejecutar otros scripts antes y después de cada _script_ por ejemplo:
-```
+```json
 "scripts": {
   "postinstall": "npm test",
   "prestart": "npm run lint",
