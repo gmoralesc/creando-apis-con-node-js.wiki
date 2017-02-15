@@ -7,12 +7,7 @@ npm --version
 
 En _Node JS_ se puede instalar los paquetes de varias maneras: locales y globales, estos primeros se instalan en el directorio actual que se encuentre la terminal, lo cual es muy importante antes de ejecutar el comando de instalación.
 
-Si no se conoce el nombre especifico del paquete se puede consultar en la [página oficial de npm](https://www.npmjs.com/), pero tambien se puede consultar desde la linea de comando:
-```
-npm search moment
-```
-
-> El término busca en el título y la descripción del paquete
+Si no se conoce el nombre especifico del paquete se puede consultar en la [página oficial de npm](https://www.npmjs.com/)
 
 Para instalar el paquete de manera local
 ```
@@ -23,9 +18,19 @@ Nótese que dentro del directorio actual se ha creado un directorio llamado ```n
 
 En la versión 2 de _npm_ dentro de cada uno de los paquetes instalados puede tener su directorio propio ```node_modules``` con las dependencias que ellos necesitan, pero desde la versión 3 de _npm_ todas los paquetes y sus dependencias son instaladas en el directorio ```node_modules``` del directorio raíz del proyecto, este es un cambio muy importante para tener en cuenta a la hora de incluir los paquetes en los módulos de _Node JS_.
 
+Podemos instalar un paquete de ejemplo:
+```
+npm install chalk
+```
+
 Podemos ver el contenido del directorio de ```node_modules``` con
 ```
 ls node_modules
+```
+
+Para desinstalar el paquete recién instalado:
+```
+npm uninstall chalk
 ```
 
 ## Utilizar paquetes 
