@@ -41,7 +41,7 @@ console.log( sum(40,2) );
 ```
 
 Ejecutamos la aplicación:
-```console
+```
 node app.js
 ```
 
@@ -99,7 +99,7 @@ Nuevamente podemos observar varios cambios:
 * La variable `mathFuncs` es un objeto con varias propiedades y funciones que se puede acceder mediante el "."
 
 Ejecutamos la aplicación:
-```console
+```
 node app.js
 ```
 
