@@ -46,7 +46,7 @@ Es posible crear _scripts_ personalizados para ejecutar diferentes tipos de tare
 },
 ```
 
-Para ejecutar esta tarea personalizada esta vez añadimos el prefijo ```run```, pues no es una "build in script", es una _script_ personalizado. 
+Para ejecutar esta tarea personalizada esta vez añadimos el prefijo ```run```, pues no es una "build in script", es un _script_ personalizado. 
 ```
 npm run lint
 ```
