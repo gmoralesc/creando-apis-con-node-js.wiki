@@ -10,3 +10,6 @@ Convertir nuestra aplicación Greeting en modular donde cada uno de ellos se enc
 ## Recomendaciones
 * En el nuevo módulo debe requerir el módulo `moment`
 * Remover el código redundante del módulo principal de la aplicación y reemplazarlo por el nuevo código que requiera el nuevo módulo
+
+***
+Siguiente: [Blocking vs Non-blocking code](Blocking-vs-Non-blocking-code)
