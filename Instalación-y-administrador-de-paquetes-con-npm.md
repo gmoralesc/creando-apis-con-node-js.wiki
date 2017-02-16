@@ -46,6 +46,8 @@ Y lo ejecutamos en la consola:
 node app.js
 ```
 
+> La extensión es opcional, la siguiente línea de comando es equivalente `node app`
+
 Viendo como resultado la fecha actual formateada
 
 Mas información de la librería moment:
