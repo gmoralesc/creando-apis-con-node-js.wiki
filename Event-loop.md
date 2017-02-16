@@ -49,3 +49,6 @@ Para concluir la programación en _Node JS_ está más orientada a Eventos que p
 Mas información del "Event loop":
 * [Event loop](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/)
 * [Timers](https://nodejs.org/api/timers.html)
+
+***
+Siguiente: [Ejercicio 3 - IMC Calculator](Ejercicio-3---IMC-Calculator)
