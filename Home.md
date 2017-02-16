@@ -17,7 +17,7 @@
 
 8. [Módulos](Módulos)
 9. [Global objects](Global-objects)
-10. [Ejercicio 2 - Greeting modular](Ejercicio-2---Greeting-modular)
+10. [Ejercicio 3 - IMC Calculator modular](Ejercicio-3---IMC-Calculator-modular)
 
 ### Events
 
