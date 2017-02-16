@@ -28,3 +28,6 @@ La mayoría de la programación con _Node JS_ es con "Non-Blocking code", son mu
 
 Mas información acerca de "Blocking" vs "Non-Blocking"
 * ["Blocking" vs "Non-Blocking"](https://nodejs.org/en/docs/guides/blocking-vs-non-blocking/)
+
+***
+Siguiente: [Event loop](Event loop)
