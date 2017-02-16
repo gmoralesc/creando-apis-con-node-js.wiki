@@ -9,15 +9,16 @@ Node REPL and process
 
 5. [Utilizando Node REPL](Utilizando-Node-REPL)
 6. [Core libraries and Process Object](Core-libraries-and-Process-Object)
+7. [Ejercicio-2 - IMC Calculator](Ejercicio-2---IMC-Calculator)
 
 Modules and global
 
-7. [Módulos](Módulos)
-8. [Global objects](Global-objects)
-9. [Ejercicio 2 - Greeting modular](Ejercicio-2---Greeting-modular)
+8. [Módulos](Módulos)
+9. [Global objects](Global-objects)
+10. [Ejercicio 3 - IMC Calculator modular](Ejercicio-3---IMC-Calculator-modular)
 
 Events
 
 9. [Blocking vs Non-blocking code](Blocking-vs-Non-blocking-code)
 10. [Event loop](Event loop)
-11. [Ejercicio 3 - IMC Calculator](Ejercicio-3---IMC-Calculator)
+11. [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
