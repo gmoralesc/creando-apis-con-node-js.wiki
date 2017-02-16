@@ -23,6 +23,7 @@ Crear una aplicación que calcule el índice de masa corporal (IMC).
 * Utilizar la librería [Chalk](https://www.npmjs.com/package/chalk) para escribir el color de la clasificación
 
 ## Extra point
-* Guardar en un archivo de texto la salida de la ejecución de la aplicación donde cada línea corresponde a:
-
+* Guardar en un archivo de texto la salida de la aplicación donde cada línea corresponde a:
 `[Fecha y hora] - IMC - Clasificación`
+
+El archivo debe ser guardado en la carpeta `HOME` del usuario autenticado del sistema. Esta información puede ser obtenida de `process.ENV`.
