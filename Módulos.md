@@ -79,10 +79,11 @@ Podemos observar diferentes cambios en este nuevo módulo:
 
 > Una sintaxis equivale de `module.exports` para el módulo de `math.js`, sin necesidad de utilizar el `module.exports`:
 ```javascript
-exports.sum = function (x, y) {
+module.exports.sum = function (x, y) {
   return x + y;
 }
 ```
+Finalmente `exports` es un objeto.
 
 A continuación modificamos `app.js` para importar el nuevo módulo:
 
