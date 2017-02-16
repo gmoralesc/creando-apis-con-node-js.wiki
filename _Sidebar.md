@@ -5,7 +5,7 @@ Configuración del ambiente de trabajo
 3. [Configuración de npm scripts](Configuración-de-npm-scripts)
 4. [Ejercicio 1 - Greeting](Ejercicio-1---Greeting)
 
-Node REPL and process
+Node REPL, Core libraries and Process Object
 
 5. [Utilizando Node REPL](Utilizando-Node-REPL)
 6. [Core libraries and Process Object](Core-libraries-and-Process-Object)
