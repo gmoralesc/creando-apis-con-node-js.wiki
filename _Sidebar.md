@@ -8,7 +8,7 @@ Configuración del ambiente de trabajo
 Node REPL and process
 
 5. [Utilizando Node REPL](Utilizando-Node-REPL)
-6. [process](Process)
+6. [Core libraries and Process Object](Core-libraries-and-Process-Object)
 
 Modules and global
 
