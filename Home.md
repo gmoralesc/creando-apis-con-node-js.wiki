@@ -23,4 +23,4 @@
 
 9. [Blocking vs Non-blocking code](Blocking-vs-Non-blocking-code)
 10. [Event loop](Event loop)
-11. [Ejercicio 3 - IMC Calculator](Ejercicio-3---IMC-Calculator)
+11. [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
