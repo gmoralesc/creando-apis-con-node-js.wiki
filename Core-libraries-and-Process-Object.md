@@ -47,4 +47,4 @@ Mas información acerca del objeto _process_:
 * [process](https://nodejs.org/api/process.html)
 
 ***
-Siguiente: [Ejercicio-2 - IMC-Calculator](Ejercicio-2---IMC-Calculator)
+Siguiente: [Ejercicio-2 - IMC Calculator](Ejercicio-2---IMC-Calculator)
