@@ -5,8 +5,8 @@ Pero qué sucede si estamos esperando una respuesta de la lectura de un archivo 
 Por lo cual es importante hacer una distinción entre el "Blocking code" y "Non-Blocking code", sencillamente este primero se ejecuta línea por línea y tiene que esperar a que termine en cambio el segundo no, para ilustrar la explicación veamos los siguientes fragmentos de código:
 
 ```javascript
-const fs = require("fs");
-const data = fs.readFileSync("/file.md");
+var fs = require("fs");
+var data = fs.readFileSync("/file.md");
 console.log(data);
 ```
 
@@ -14,8 +14,8 @@ Lo importante del fragmento de código anterior es que la instrucción `console.
 
 Por otra parte veamos el siguiente fragmento de código
 ```javascript
-const fs = require('fs');
-fs.readFile('/file.md', function (err, data) {
+var fs = require("fs");
+fs.readFile("/file.md", function (err, data) {
   if (err) throw err;
   console.log(data);
 });
