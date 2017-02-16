@@ -3,9 +3,11 @@
 Crear una aplicación que calcule el índice de masa corporal (IMC).
 
 * Recibir los siguientes argumentos por la línea de comando: altura (cm) y masa (kg).
-* Escribir la fecha y hora del sistema.
-* Escribir el valor del IMC.
-* Escribir la clasificación del resultado según la siguiente tabla:
+* Escriba por pantalla "Calculando ..."
+* Después de un segundo escriba:
+  * Fecha y hora del sistema.
+  * Valor del IMC.
+  * La clasificación del resultado según la siguiente tabla:
 
 | IMC           | Clasificación                 | Color    |
 |---------------|-------------------------------|----------|
