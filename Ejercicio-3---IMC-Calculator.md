@@ -24,4 +24,5 @@ Crear una aplicación que calcule el índice de masa corporal (IMC).
 
 ## Extra point
 * Guardar en un archivo de texto la salida de la ejecución de la aplicación donde cada línea corresponde a:
-[Fecha y hora] - IMC - Clasificación
+
+`[Fecha y hora] - IMC - Clasificación`
