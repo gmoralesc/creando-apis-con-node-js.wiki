@@ -20,5 +20,5 @@
 
 ### Events
 
-9. [Blocking vs Unblocking](Blocking vs Unblocking)
+9. [Blocking vs Non-blocking code](Blocking-vs-Non-blocking)
 10. [Event loop](Event loop)
