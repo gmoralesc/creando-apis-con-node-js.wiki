@@ -1,7 +1,7 @@
 El "Event loop" es lo que permite a _Node JS_ realizar operaciones asincronicas (Non-blocking), a pesar de que este es "single thread", delegando operaciones al kernel del sistema siempre que sea posible. 
 
 Para ser más descriptivos es una cola de eventos suscritos que _Node JS_ está revisando para saber cual de ellos ha terminado e invocar el código asociado a este, revisemos nuevamente el código de ejemplo de la sección anterior con una pequeña modificación:
-```
+```javascript
 var fs = require("fs");
 
 function readedFile(err, data) {
