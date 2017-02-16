@@ -51,4 +51,4 @@ Mas información del "Event loop":
 * [Timers](https://nodejs.org/api/timers.html)
 
 ***
-Siguiente: [Ejercicio 3 - IMC Calculator](Ejercicio-3---IMC-Calculator)
+Siguiente: [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
