@@ -1,6 +1,10 @@
 ## Core libraries
 
-_Node JS_ utiliza por defecto la librería **V8** como "engine" de _Javascript_, originalmente fue creada por Google y posteriormente liberada como Open Source, actualmente es la misma que utiliza el navegador Google Chrome igualmente como "engine" de _Javascript_. Esta librería está escrita en C++ y es la encargada de convertir el código _Javscript_ en código de máquina, pero adicionalmente _Node JS_ utiliza otras librerías hechas en C++ como **libuv** para todas las operaciones _I/O asincrónicas_. Por lo cual este sería la arquitectura utilizada por _Node JS_ con V8:
+_Node JS_ está escrito en C++ y utiliza librerías como **V8**, la cual es la encargada de convertir el código _Javascript_ en código de máquina. 
+
+De hecho esta librería (V8) tambíen está escrita en C++ (originalmente fue creada por Google y posteriormente liberada como Open Source) por lo tanto _Node JS_ la incluye dentro de su código fuente para poder utilizar todas sus funcionalidades, otro ejemplo es Google Chrome también escrito en C++ y de igual manera utiliza V8 como librería "engine" de _JavaScript_ pero la implementación que este hace es para Web y no para "desktop"/"server" como _Node JS_. 
+
+Otras librerías utilizadas por _Node JS_ (también hechas en C++) esta **libuv** que agrega el soporte para todas las operaciones _asincrónicas de entrada / salida_, esto quiere decir que _Node JS_ soporta el uso de librerías escritas en C++.
 
 |      Node JS      |
 |:-----------------:|
@@ -9,8 +13,10 @@ _Node JS_ utiliza por defecto la librería **V8** como "engine" de _Javascript_,
 | Código de máquina |
 
 Mas información acerca de V8:
+* [Código fuente Node JS](https://github.com/nodejs/node)
 * [V8](https://developers.google.com/v8/)
-* [libuv](https://github.com/libuv/libuv)
+* [Código fuente V8](https://github.com/v8/v8)
+* [Código fuente libuv](https://github.com/libuv/libuv)
 
 ## Process Object
 
