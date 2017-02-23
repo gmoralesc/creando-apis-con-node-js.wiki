@@ -1,16 +1,10 @@
 ## Core libraries
 
-_Node JS_ está escrito en C++ y utiliza librerías como **V8**, la cual es la encargada de convertir el código _Javascript_ en código de máquina. 
+_Node JS_ está escrito en C++ e incluye varias librerías para adicionar funcionalidades, dos de las más importantes son **V8** y **libuv**, de hecho estas librerías también están escritas en C++.
 
-De hecho esta librería (V8) tambíen está escrita en C++ (originalmente fue creada por Google y posteriormente liberada como Open Source) por lo tanto _Node JS_ la incluye dentro de su código fuente para poder utilizar todas sus funcionalidades, otro ejemplo es Google Chrome también escrito en C++ y de igual manera utiliza V8 como librería "engine" de _JavaScript_ pero la implementación que este hace es para Web y no para "desktop"/"server" como _Node JS_. 
+_V8_ es la encargada de convertir el código escrito por el usuario en _Javascript_ a código de máquina, inclusive Google Chrome (que también escrito en C++) de igual manera utiliza _V8_ como librería "engine" de _JavaScript_ pero la implementación que hace este es para Web y no para "desktop"/"server" como _Node JS_. _libuv_ agrega el soporte para todas las operaciones _asincrónicas de entrada / salida_.
 
-Otras librerías utilizadas por _Node JS_ (también hechas en C++) esta **libuv** que agrega el soporte para todas las operaciones _asincrónicas de entrada / salida_, esto quiere decir que _Node JS_ soporta el uso de librerías escritas en C++.
-
-|      Node JS      |
-|:-----------------:|
-|     Javascript    |
-|      C++ / V8     |
-| Código de máquina |
+De hecho _Node JS_ soporta la incorporación de librerías escritas en C++ y la incorporación de estas mismas se realiza mediante los "bindings".
 
 Mas información acerca de V8:
 * [Código fuente Node JS](https://github.com/nodejs/node)
