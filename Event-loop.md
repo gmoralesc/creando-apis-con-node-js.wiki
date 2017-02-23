@@ -1,6 +1,7 @@
 El "Event loop" es lo que permite a _Node JS_ realizar operaciones asincronicas (Non-blocking), a pesar de que este es "single thread", delegando operaciones al kernel del sistema siempre que sea posible. 
 
-Para ser más descriptivos es una cola de eventos suscritos que _Node JS_ está revisando para saber cual de ellos ha terminado e invocar el código asociado a este, revisemos nuevamente el código de ejemplo de la sección anterior con una pequeña modificación:
+Para ser más descriptivos es una cola de eventos suscritos que _Node JS_ está revisando constantemente para saber cual de ellos ha terminado e invocar el código asociado a este, revisemos nuevamente el código de ejemplo de la sección anterior con una pequeña modificación:
+
 ```javascript
 var fs = require("fs");
 
@@ -16,9 +17,9 @@ console.log("more work");
 
 > Para mejorar la legibilidad del ejemplo hemos creado la función `readedFile` (El nombre no es tan importante).
 
-Una vez ejecutamos el programa y llega a la instrucción `fs.readFile("/file.md", readedFile);`:
+De una manera muy simplificada, una vez ejecutamos el programa y llega a la instrucción `fs.readFile("/file.md", readedFile);`:
 
-1. La instrucción se ejecuta y registra un "evento" en el "Event loop" con su respectivo "callback" (`readedFile`).
+1. La instrucción se ejecuta y registra un "evento" en el "Event loop" con su respectivo "callback" (`readedFile`), y devuelve el control a la aplicación.
 2. El "Event loop" verifica en su cola que eventos han terminado.
 3. Una vez que finalice la lectura del archivo (No es posible determinar cuándo terminará pues es un operación asincrónica) se marca como finalizado el evento.
 4. El "Event loop" verifica en su cola que eventos han terminado, esta vez el evento ha finalizado y por lo tanto el "Event loop" invoca el "callback" asociada a este evento, en este caso la función `readedFile`.
