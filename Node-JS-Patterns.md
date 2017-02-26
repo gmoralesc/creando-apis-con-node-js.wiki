@@ -1,5 +1,5 @@
 ## Modularización
-1. Single Responsibility Module pattern
+1. Single Responsibility
 2. Module pattern
 
 ## Node and ES6(ES2015)
