@@ -1,22 +1,25 @@
-Modularization
-Single Responsibility Module pattern
-Module pattern
+## Modularización
+1. Single Responsibility Module pattern
+2. Module pattern
 
-Node and ES6(ES2015)
-Setting up tools
-Common js vs imports
+## Node and ES6(ES2015)
+3. Babel and features
+4. Setting up tools
+5. Common js vs imports
 
-Environment Variables / Hiding Secrets in Node.js Apps
-Debugging Node JS in chrome
-Nodemon
+## Debugging Node JS in chrome
+6. Debugging 
+7. Environment Variables / Hiding Secrets in Node.js Apps
+8. Nodemon
 
-Function statement vs function expression
-Event driven pattern / React pattern
-Callback pattern
-Observer patterns
-EventEmitter
+## Event driven
+9. Function statement vs function expression
+10. Callback pattern
+11. React pattern
+12. Observer patterns
+13. EventEmitter
 
-File Manipulation
-Paths and FS Module
-Reading and wriying Sync vs Async files
-I/O Part I → File CRUD operations
+## File Manipulation
+14. Paths and FS Module
+15. Reading and wriying Sync vs Async files
+16. I/O Part I → File CRUD operations
