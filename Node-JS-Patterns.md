@@ -7,19 +7,20 @@
 4. Setting up tools
 5. Common js vs imports
 
+## File Manipulation
+6. React pattern
+7. Paths and FS Module
+8. Reading and wriying Sync vs Async files
+9. I/O Part I → File CRUD operations
+
 ## Debugging Node JS in chrome
-6. Debugging 
-7. Environment Variables / Hiding Secrets in Node.js Apps
-8. Nodemon
+10. Debugging 
+11. Environment Variables / Hiding Secrets in Node.js Apps
+12. Nodemon
 
 ## Event driven
-9. Function statement vs function expression
-10. Callback pattern
-11. React pattern
-12. Observer patterns
-13. EventEmitter
-
-## File Manipulation
-14. Paths and FS Module
-15. Reading and wriying Sync vs Async files
-16. I/O Part I → File CRUD operations
+13. Function statement vs function expression
+14. Callback pattern
+15. Observer patterns
+16. EventEmitter
+17. Asynchronous Control Flow Patterns with Callbacks
