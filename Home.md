@@ -10,7 +10,7 @@
 ### Node REPL, Core libraries and Process Object
 
 5. [Utilizando Node REPL](Utilizando-Node-REPL)
-6. [Core libraries and Process Object](Core-libraries-and-Process-Object)
+6. [Librerias core y Objeto Process](Core-libraries-and-Process-Object)
 7. [Ejercicio-2 - IMC Calculator](Ejercicio-2---IMC-Calculator)
 
 ### Modules and global
