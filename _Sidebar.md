@@ -8,7 +8,7 @@ Configuración del ambiente de trabajo
 Node REPL, Core libraries and Process Object
 
 5. [Utilizando Node REPL](Utilizando-Node-REPL)
-6. [Librerias Core y el objeto Process](Core-libraries-and-Process-Object)
+6. [Librerias Core y el objeto Process](Librerias-Core-y-el-Objecto-Process)
 7. [Ejercicio-2 - IMC Calculator](Ejercicio-2---IMC-Calculator)
 
 Modules and global
