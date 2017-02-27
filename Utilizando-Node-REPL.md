@@ -46,4 +46,4 @@ Mas información acerca de Node REPL:
 * [Node REPL](https://nodejs.org/api/repl.html) 
 
 ***
-Siguiente: [process](Process)
+Siguiente: [process](Librerias-Core-y-el-Objecto-Process)
