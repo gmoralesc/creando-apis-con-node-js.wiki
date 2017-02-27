@@ -1,4 +1,4 @@
-## Core libraries
+## Librerias Core
 
 _Node JS_ está escrito en C++ e incluye varias librerías para adicionar funcionalidades, dos de las más importantes son **V8** y **libuv**, de hecho estas librerías también están escritas en C++.
 
