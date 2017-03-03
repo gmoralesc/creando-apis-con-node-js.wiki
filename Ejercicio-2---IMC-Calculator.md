@@ -17,7 +17,7 @@ Crear una aplicación que calcule el índice de masa corporal (IMC).
 | 18.50 - 24.99 | Peso Normal                   | Verde    |
 | 25.00 - 29.99 | Sobrepeso                     | Amarillo |
 | 30.00 - 34.99 | Obeso: Tipo I                 | Rojo     |
-| 30.00 - 34.99 | Obeso: Tipo II                | Rojo     |
+| 35.00 - 39.99 | Obeso: Tipo II                | Rojo     |
 | >40.00        | Obeso: Tipo III               | Rojo     |
 
 ## Recomendaciones
