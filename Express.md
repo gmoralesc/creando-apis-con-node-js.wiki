@@ -37,4 +37,7 @@
 21. get one, update, route params id, exports params
 22. delete
 
+--
 
+23. Categories CRUD
+24. Post relationship
