@@ -139,3 +139,7 @@ Antes de finalizar hacemos commit de nuestro trabajo
 git add .
 git commit -m "Organizing the app"
 ```
+
+Mas información:
+* [Express JS](http://expressjs.com/)
+* [Nodemon](https://www.npmjs.com/package/nodemon)
