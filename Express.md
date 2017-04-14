@@ -64,9 +64,57 @@ Mas información:
 
 * [HTTP](https://nodejs.org/dist/latest-v6.x/docs/api/http.html)
 
---
+# Utilizando Express
 
-3. Replace Simple Web Server with Express - _Route_
+Express es un módulo con un nivel de popularidad muy alto e inclusive [Node JS lo adoptó Express](https://nodejs.org/en/blog/announcements/foundation-express-news/) dentro de su ecosistema, según la definición en su [página Web](http://expressjs.com/): "Con miles de métodos de programa de utilidad HTTP y middleware a su disposición, la creación de una API sólida es rápida y sencilla.", por lo tanto es un candidato muy bueno para crear una API.
+
+## Incluyendo Express
+
+Antes de continuar vamos a crear una rama para trabajar:
+
+```
+git checkout -b feature/02-using-express
+```
+
+Instalamos el módulo de ``express`` como una dependencia de nuestro proyecto
+
+```
+npm install express --save
+```
+
+Luego reemplazamos el código existente del archivo `index.js`por el siguiente:
+
+```javascript
+"use strict";
+
+const express = require('express');
+const app = express();
+
+const hostname = '127.0.0.1';
+const port = 3000;
+
+app.get('/', (req, res) => {
+  res.send('Hello World\n');
+});
+
+app.listen(port, hostname, () => {
+  console.log(`Server running at http://${hostname}:${port}/`);
+});
+```
+
+Si el servidor se esta ejecutando lo detenemos con `CTRL+C`, lo ejecutamos nuevamente `npm start` y navegamos en la dirección `http://localhost:3000`.
+
+Aparentemente vemos el mismo resultado, pero `express` nos ha brindado un poco mas de simplicidad en el código y ha incorporado una gran cantidad de funcionalidades, las cuales veremos más adelante.
+
+Antes de finalizar hacemos commit de nuestro trabajo
+
+```
+git add .
+git commit -m "Add express"
+```
+
+[Git diff](https://github.com/gmoralesc/nodejs/commit/5f313bb35e277ad0a68043f583657f9e312ef59c)
+
 4. Start Script and nodemon 
 5. Config file
 
