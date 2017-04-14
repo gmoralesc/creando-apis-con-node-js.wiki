@@ -142,9 +142,62 @@ git add .
 git commit -m "Add nodemon and dev script"
 ```
 
-5. Config file
+## Organizing the app
 
---
+Antes de continuar vamos a organizar nuestra aplicación, crearemos diferentes módulos cada uno con su propósito específico. Creamos un directorio llamado `server` donde se almacenarán todos los archivos relacionados como su mismo nombre lo dice: servidor, además del API y los archivos de configuración. 
+
+```
+mkdir server
+touch server/index.js
+mkdir -p server/config
+touch server/config/index.js
+```
+
+Copiamos el contenido de nuestro archivo `index.js` y lo pegamos en `server/index.js` con las siguientes modificaciones:
+
+```javascript
+"use strict";
+
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => {
+  res.send('Hello World\n');
+});
+
+module.exports = app;
+```
+
+Como podemos observar ahora nuestra aplicación de `express` es un módulo que tiene una sola responsabilidad de levantar nuestra aplicación, además los módulos son mas fáciles de hacer "unit Testing".
+
+En el archivo `server/config/index.js` centralizamos todas las configuraciones de la aplicación que hasta el momento tenemos y nuevamente lo exportamos como un módulo:
+
+```javascript
+"use strict";
+
+const config = {
+    hostname: "127.0.0.1",
+    port: 3000
+};
+
+module.exports = config;
+```
+
+De vuelta en nuestro archivo raíz `index.js`, lo reescribimos quitándole las múltiples responsabilidades que tenia y dejándolo solo con la responsabilidad de hacer el "boostraping" de la aplicación utilizando los módulos creados posteriormente:
+
+```javascript
+"use strict";
+
+const app = require("./server");
+
+const config = require("./server/config");
+
+app.listen(config.port, config.hostname, () => {
+  console.log(`Server running at http://${config.hostname}:${config.port}/`);
+});
+```
+
+Si visitamos nuevamente el navegador en la dirección `http://localhost:3000` todo debe estar funcionando sin ningún problema.
 
 6. 404 Message - _Middleware_
 7. 500 Message - _Error_
