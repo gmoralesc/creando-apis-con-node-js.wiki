@@ -129,4 +129,13 @@ app.listen(config.port, config.hostname, () => {
 });
 ```
 
+[02-using-express - Organizing the app - Git Diff](https://github.com/gmoralesc/nodejs/commit/9029d7e1013e05673217bf3303ce21f3d8c9b520)
+
 Si visitamos nuevamente el navegador en la dirección `http://localhost:3000` todo debe estar funcionando sin ningún problema.
+
+Antes de finalizar hacemos commit de nuestro trabajo
+
+```
+git add .
+git commit -m "Organizing the app"
+```
