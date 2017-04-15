@@ -132,7 +132,7 @@ git add .
 git commit -m "Add middleware for not found routes and errors"
 ```
 
-[feature/03-handle-errors-and-logs - Add middleware for not found routes and errors - Git Diff](https://github.com/gmoralesc/nodejs/commit/1e520e35eab94361b0ce87f760e7f7f8aa800bfb)
+[feature/03-handle-errors-and-logs - Add middleware for not found routes and errors - Git Diff](https://github.com/gmoralesc/nodejs/commit/5f702ca7e4ffb360c3dbaabeac610f9a4cdba54f)
 
 ### Utilizando Morgan y Winston para los logs
 
