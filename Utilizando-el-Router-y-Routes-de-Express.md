@@ -38,7 +38,7 @@ mkdir -p server/api
 touch server/api/index.js
 ```
 
-Editamos el último archivo creado `server/api/index.js` con el siguiente contenido:
+Editamos el último archivo creado `server/api/index.js` y lo convertimos en un módulo con el siguiente contenido:
 
 ```javascript
 "use strict";
@@ -71,9 +71,14 @@ const app = express();
 // Setup middleware
 app.use(morgan("common"));
 
+// Setup router and routes
 app.use("/api", api);
 
 ...
 ```
 
-Ahora estamos utilizando un `Router` de express para manejar los llamados de las rutas de los `users`
+Hemos realizado unos cambios muy importantes, en cuanto a organización, responsabilidad y modularidad:
+
+1. Hemos creado un `Router` para manejar las rutas relacionadas con los `users` independientemente el prefijo que se vaya a utilizar
+2. Hemos "montado" en el prefijo `api` todas nuestras rutas creadas hasta al momento lo que permite facilmente cambiar el prefijo sin tener que modificar ninguna ruta.
+
