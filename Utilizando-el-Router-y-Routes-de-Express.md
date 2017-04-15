@@ -148,8 +148,10 @@ De esta manera nuestra API responde con la versión 2 con el prefijo `/api/v2` o
 
 Antes de continuar guardamos nuestro progreso:
 
+```
 git add .
 git commit -m "Versioning API"
+```
 
 Mas información:
 * [Express Routing](http://expressjs.com/es/guide/routing.html)
