@@ -7,5 +7,73 @@ git checkout -b feature/04-using-router-and-routes
 Como ya vimos anteriormente hemos definido la ruta para la raíz de nuestra API y de la misma manera manera podemos definir todas las rutas que necesitamos para nuestra API, modificamos la definición de la ruta raíz en el archivo `server/index.js` de la siguiente manera:
 
 ```javascript
+app.get("/api/users", (req, res, next) => {
+  logger.info("Get all users");
+  res.json({
+    "message": "Get all Users"
+  });
+});
+```
+
+El siguiente código funcionará pero de alguna manera no es muy dinámico de hecho si definimos más rutas y por algún motivo deseamos cambiar el prefijo por ejemplo de `/api/` a `/api/v1/` nos tocaria modificar todas las rutas o `/users` a `members` sería lo mismo, por lo cual realizaremos varios cambios importantes:
+
+1. Cambiar el "signature" del middleware utilizado, introduciendo el `route` de express
+
+```javascript
+app.route("/api/users")
+ .get((req, res, next) => {
+    logger.info("Get all users");
+    res.json({
+      "message": "Get all Users"
+    });
+});
+```
+
+Tenemos un pequeño cambio significativo aquí, al menos a la misma ruta le puede anexar diferentes métodos como: GET, POST, DELETE, etc. Pero aún depende mucho del primer parámetro, el nombre de la ruta.
+
+2. Creamos un directorio que contendrá todos los directorios y archivos relacionados con el API
 
 ```
+mkdir -p server/api
+touch server/api/index.js
+```
+
+Editamos el último archivo creado `server/api/index.js` con el siguiente contenido:
+
+```javascript
+"use strict";
+
+const router = require("express").Router();
+const logger = require("winston");
+
+router.get("/users", (req, res, next) => {
+    logger.info("Get all Users");
+    res.json({
+      "message": "Get all Users"
+    });
+  });
+
+module.exports = router;
+```
+
+Y modificamos el archivo `server/index.js` 
+
+```javascript
+"use strict";
+
+const express = require("express");
+const morgan = require("morgan");
+const logger = require("winston");
+
+const api = require("./api");
+
+const app = express();
+// Setup middleware
+app.use(morgan("common"));
+
+app.use("/api", api);
+
+...
+```
+
+Ahora estamos utilizando un `Router` de express para manejar los llamados de las rutas de los `users`
