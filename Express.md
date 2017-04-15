@@ -1,11 +1,10 @@
 --
 
-16. Getting params and bodyparser - get/1 req.params.id , post/1 BODY PARSER req.body.id, url-www-encoded, json
+17. Install mongodb, robomongo. mongoose
+18. conexión and config db > url
 
 --
 
-17. Install mongodb, robomongo. mongoose
-18. config db > url
 19. users-model.js > post controller
 20. get all, promise signature and blue bird
 21. get one, update, route params id, exports params
