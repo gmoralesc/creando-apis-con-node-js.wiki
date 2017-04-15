@@ -6,7 +6,8 @@ git checkout -b feature/03-handle-errors-and-logs
 
 Hasta el momento la única "Ruta" que tenemos configurada en nuestro proyecto con `express` es `/` (La raíz del proyecto) y con el método GET, ¿Pero qué sucede si tratamos de acceder otra ruta?. Pues no existe ningún "Middleware" que la procese y terminará en un error.
 
-Analizemos el fragmento de código que define la ruta:
+Si vamos al navegador y tratamos de acceder a una ruta como `localhost:3000/users` obtendremos un resultado generico como:
+`Cannot GET /users` y un código HTTP 404, pero nosotros podemos controlar esto. Primero analizemos el fragmento de código que define la ruta:
 
 ```javascript
 app.get('/', (req, res) => {
@@ -19,7 +20,7 @@ app.get('/', (req, res) => {
 3. Una vez se cumplen los criterios establecidos en la aplicación la función de "callback" es ejecutada de hecho esta función en express es un "middleware" (La cual definimos más adelante)
 4. Una vez se enviada la respuesta por parte del servidor (`res.send("Hello world")`) el flujo se detiene y no son invocadas más llamados.
 
-## Express Middleware
+### Express Middleware
 
 "Las funciones de middleware son funciones que tienen acceso al objeto de solicitud (req), al objeto de respuesta (res) y a la siguiente función de middleware en el ciclo de solicitud/respuestas de la aplicación. La siguiente función de middleware se denota normalmente con una variable denominada next."
 
@@ -64,7 +65,16 @@ Nótese varias cosas importantes en el fragmento de código anterior:
 3. Estamos estableciendo el código de la respuesta con `res.status(404)` al equivalente a una página no encontrada.
 4. Estamos respondiendo explícitamente un objeto tipo `json` sin necesidad de establecer el `Content-Type`, pues express lo hace automáticamente por nosotros.
 
-404 Message - Middleware
+Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost:3000/users` obtendremos el mensaje que establecimos en el "middleware" de fallback que colocamos al final de la definición de rutas y con el código 404 el cual sigue siendo el adecuado:
+
+```json
+{
+  "error": "Error. Route not found"
+}
+```
+
+### Manejo de errores
+
 500 Message - Error
 Log Router (Morgan) and Logger (Winston)
 
