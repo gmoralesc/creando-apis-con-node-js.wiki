@@ -153,7 +153,7 @@ router.route("/:id")
 ...
 ```
 
-[feature/05-create-api-layout - Create API layout for Users - Git Diff](https://github.com/gmoralesc/nodejs/commit/ad711d01908f6294ef8346ebc60d936845c1b584)
+[feature/05-create-api-layout - Create API layout for Users - Git Diff](https://github.com/gmoralesc/nodejs/commit/0c35c75f23804a574dfd021244219ee2812be789)
 
 Antes de continuar guardamos nuestro progreso:
 
@@ -161,3 +161,18 @@ Antes de continuar guardamos nuestro progreso:
 git add .
 git commit -m "Create API layout for Users"
 ```
+
+De las misma manera duplicamos este layout para nuestras otras dos entidades: `posts` and `categories`, editando los respectivos enlaces en los archivos de ruta. Resultando la siguiente estructura de directorio API:
+
+```
+api/
+  controllers/
+    categories.js
+    posts.js
+    users.js
+  routes/
+    categories.js
+    posts.js
+    users.js
+```
+
