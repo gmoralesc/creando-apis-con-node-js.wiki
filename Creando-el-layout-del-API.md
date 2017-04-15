@@ -176,3 +176,29 @@ api/
     users.js
 ```
 
+Finalmente editamos el archivo de montaje de nuestro API (`server/api/index.js`) de la siguiente manera:
+
+```javascript
+"use strict";
+
+const router = require("express").Router();
+
+const categoriesRoutes = require("./routes/categories");
+const postsRoutes = require("./routes/posts");
+const usersRoutes = require("./routes/users");
+
+router.use("/categories", categoriesRoutes);
+router.use("/posts", postsRoutes);
+router.use("/users", usersRoutes);
+
+module.exports = router;
+```
+
+[feature/05-create-api-layout - Create API layout for Categories and Posts - Git Diff](https://github.com/gmoralesc/nodejs/commit/8861972de73d9c859c361da0707746a0de24989c)
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Create API layout for Categories and Posts"
+```
