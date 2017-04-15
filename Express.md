@@ -1,10 +1,3 @@
-
-
-6. 404 Message - _Middleware_
-7. 500 Message - _Error_
-8. Log Router (Morgan) and Logger (Winston)
-9. Reorganize modules server and index
-
 --
 
 10. Setup Basic API in Server File with Route - _Route_
