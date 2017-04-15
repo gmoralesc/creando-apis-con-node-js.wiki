@@ -146,7 +146,7 @@ npm install morgan winston --save
 
 Y modificamos el archivo `server/index.js`:
 
-```
+```javascript
 "use strict";
 
 const express = require('express');
@@ -184,6 +184,8 @@ module.exports = app;
 ```
 
 [feature/03-handle-errors-and-logs - Add route logger and cutsom log - Git Diff](https://github.com/gmoralesc/nodejs/commit/71a074afcc3e42870ac236989a96fe02bdd2f095)
+
+Si navegamos entre las rutas podremos ver los diferentes mensajes de consola que imprimimos con nuestros logs
 
 Mas información:
 * [Morgan](https://www.npmjs.com/package/morgan)
