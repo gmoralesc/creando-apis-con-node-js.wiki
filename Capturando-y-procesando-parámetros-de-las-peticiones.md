@@ -126,7 +126,14 @@ Ahora intentamos una vez más:
 curl http://localhost:3000/api/users --request POST --data '{ "_id": 2, "name": "Pedro Perez" }'
 ```
 
-Esta vez obtenemos la respuesta que esperábamos ya que "body-parser" se encargó de formatear los parámetros del cuerpo del documento y exponerlo en el objeto `body` en el objeto `req`;
+Esta vez obtenemos la respuesta que esperábamos ya que "body-parser" se encargó de formatear los parámetros del cuerpo del documento y exponerlo en el objeto `body` en el objeto `req`.
+
+Podemos modificar las otras acciones del controlador de usuarios para al menos retornar los parámetros recibidos:
+
+```javascript
+"use strict";
+
+const logger = require("winston");
 
 exports.all = (req, res, next) => {
     res.json([
@@ -134,6 +141,45 @@ exports.all = (req, res, next) => {
         { "_id": 2, "name": "Juan Perez" }
     ]);
 };
+
+exports.post = (req, res, next) => {
+    logger.info(req.body);
+    let user = req.body;
+
+    res.json(user);
+};
+
+exports.get = (req, res, next) => {
+    logger.info(req.params.id);
+    let id = req.params.id;
+
+    res.json({ "_id": id });
+};
+
+exports.put = (req, res, next) => {
+    logger.info(req.params.id);
+    logger.info(req.body);
+    let id = req.params.id;
+    let update = req.body;
+
+    res.json(update);
+};
+
+exports.delete = (req, res, next) => {
+    logger.info(req.params.id);
+    let id = req.params.id;
+
+    res.json({ "_id": id });
+};
+```
+[feature/06-handling-params-from-request - Handling params from request - Git Diff](https://github.com/gmoralesc/nodejs/commit/f794495d588cd87d60fccb21f4044b7c8b74e61c)
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Handling params from request"
+```
 
 Mas información:
 * [body-parser](https://www.npmjs.com/package/body-parser)
