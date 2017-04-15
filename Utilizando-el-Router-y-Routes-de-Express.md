@@ -124,6 +124,8 @@ app.use("/api/v1", api);
 ...
 ```
 
+[feature/04-using-router-and-routes - Versioning API - Git diff](https://github.com/gmoralesc/nodejs/commit/3e45c92972ccd34f0dd8b58d7764126ab8c61581)
+
 Como tenemos hasta el momento una sola versión de nuestra API y hemos configurado que nuestra API responda con las mismas rutas si se invoca con el prefijo de `v1` o no, dejando como la última versión la misma `v1`. 
 
 En un caso hipotético (NO MODIFICAR NUEVAMENTE EL ARCHIVO) que creemos la versión 2 del API podriamos modificar los archivos de la siguiente manera:
@@ -144,4 +146,10 @@ app.use("/api/v2", api);
 
 De esta manera nuestra API responde con la versión 2 con el prefijo `/api/v2` o `/api` y si se desea acceder a la versión "legacy" (Versión 1) de nuestra API sería exclusivamente con el prefijo `/api/v1`.
 
-[feature/04-using-router-and-routes - Versioning API - Git diff](https://github.com/gmoralesc/nodejs/commit/3e45c92972ccd34f0dd8b58d7764126ab8c61581)
+Antes de continuar guardamos nuestro progreso:
+
+git add .
+git commit -m "Versioning API"
+
+Mas información:
+* [Express Routing](http://expressjs.com/es/guide/routing.html)
