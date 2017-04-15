@@ -98,3 +98,48 @@ Antes de continuar guardamos nuestro progreso:
 git add .
 git commit -m "Setting an API mount point and basic router for users"
 ```
+
+### Manejo de versiones de API
+
+Es normal que un API tenga diferentes versiones en el tiempo, pero con los cambios que realizamos anteriormente facilitará esta administración, para emular esta situación realizamos el siguiente cambio:
+
+```
+mkdir -p server/api/v1
+mv server/api/index.js server/api/v1/index.js
+`
+``
+
+Finalmente cambiamos el punto de montaje de nuestra API en el archivo `server/index.js`, modificando las siguientes lineas
+
+```javascript
+...
+
+const api = require("./api/v1");
+...
+
+// Setup router and routes
+app.use("/api", api);
+app.use("/api/v1", api);
+
+...
+```
+
+Como tenemos hasta el momento una sola versión de nuestra API y hemos configurado que nuestra API responda con las mismas rutas si se invoca con el prefijo de `v1` o no, dejando como la última versión la misma `v1`. 
+
+En un caso hipotético (NO MODIFICAR NUEVAMENTE EL ARCHIVO) que creemos la versión 2 del API podriamos modificar los archivos de la siguiente manera:
+
+```javascript
+...
+
+const api1 = require("./api/v1");
+const api = require("./api/v2");
+...
+
+// Setup router and routes
+app.use("/api", api);
+app.use("/api/v1", api1);
+app.use("/api/v2", api);
+...
+```
+
+De esta manera nuestra API responda con la versión 2 con el prefijo `/api/v2` o `/api` y si se desea a la versión "legacy" (Versión 1) de nuestra API seria exclusivamente `/api/v1`.
