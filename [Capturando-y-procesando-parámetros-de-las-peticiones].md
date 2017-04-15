@@ -75,25 +75,58 @@ Podemos observar el resultado en nuestra consola de peticiones:
 
 ### Capturar datos desde formularios u objetos json
 
+En las peticiones los datos enviados por los métodos POST and PUT son enviados en el cuerpo (body) de la petición, por lo tanto no podemos obtenerlos por `req.params` si no por `req.body`, pero antes de hacer la petición modifiquemos la acción de POST del controlador de usuarios:
 
-
-curl http://localhost:3000/api/users --data '{ "id": 1, "name": "Pedro Perez" }'
-
+```javascript
 exports.post = (req, res, next) => {
     logger.info(req.body);
     res.json(req.body);
 };
+```
 
-npm install body-parser
+Ahora vamos a emular enviar datos por el método POST y un objeto json con los datos del usuario:
 
+```
+curl http://localhost:3000/api/users --request POST --data '{ "_id": 2, "name": "Pedro Perez" }'
+```
+
+> Para emular el envío de datos mediante un formulario en vez de utilizar `--data` y el payload se podría utilizar `--form _id=1 --form "name=Pedro Perez"` 
+
+Lamentablemente no obtenemos la respuesta que deseamos ya que el cuerpo del documento se debe procesar antes, para esto existe un paquete que nos ayudará con esta parte "body parser", instalamos el paquete como una dependencia de nuestro proyecto:
+
+```
+npm install body-parser --save
+```
+
+Incluimos las funciones de middleware en el archivo de `server/index.js`:
+
+```javascript
+...
+
+const logger = require("winston");
 const bodyParser = require('body-parser');
 
+const api = require("./api/v1");
+
+const app = express();
+// Setup middleware
+app.use(morgan("common"));
 // parse application/x-www-form-urlencoded 
 app.use(bodyParser.urlencoded({ extended: false }));
 // parse application/json 
 app.use(bodyParser.json());
 
-curl http://localhost:3000/api/users --data '{ "id": 1, "name": "Pedro Perez" }'
+...
+
+```
+
+Ahora intentamos una vez más:
+
+```
+curl http://localhost:3000/api/users --request POST --data '{ "_id": 2, "name": "Pedro Perez" }'
+```
+
+Esta vez obtenemos la respuesta que esperábamos ya que "body-parser" se encargó de formatear los parámetros del cuerpo del documento y exponerlo en el objeto `body` en el objeto `req`;
 
 exports.all = (req, res, next) => {
     res.json([
@@ -102,5 +135,5 @@ exports.all = (req, res, next) => {
     ]);
 };
 
-
-https://www.npmjs.com/package/body-parser
+Mas información:
+* [body-parser](https://www.npmjs.com/package/body-parser)
