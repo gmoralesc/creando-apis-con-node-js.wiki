@@ -9,7 +9,7 @@ curl http://localhost:3000/api/users --data '{ "id": 1, "name": "Pedro Perez" }'
 
 exports.post = (req, res, next) => {
     logger.info(req.body);
-    res.json(JSON.parse(req.body));
+    res.json(req.body);
 };
 
 npm install body-parser
@@ -22,5 +22,12 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 
 curl http://localhost:3000/api/users --data '{ "id": 1, "name": "Pedro Perez" }'
+
+exports.all = (req, res, next) => {
+    res.json([
+        { "_id": 1, "name": "Pedro Perez" },
+        { "_id": 2, "name": "Juan Perez" }
+    ]);
+};
 
 https://www.npmjs.com/package/body-parser
