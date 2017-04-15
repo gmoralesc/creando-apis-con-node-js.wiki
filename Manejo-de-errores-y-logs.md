@@ -65,7 +65,7 @@ Nótese varias cosas importantes en el fragmento de código anterior:
 3. Estamos estableciendo el código de la respuesta con `res.status(404)` al equivalente a una página no encontrada.
 4. Estamos respondiendo explícitamente un objeto tipo `json` sin necesidad de establecer el `Content-Type`, pues express lo hace automáticamente por nosotros.
 
-Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost:3000/users` obtendremos el mensaje que establecimos en el "middleware" de fallback que colocamos al final de la definición de rutas y con el código 404 el cual sigue siendo el adecuado:
+Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost:3000/users` obtendremos el mensaje que establecimos en el "middleware" de "fallback" que colocamos al final de la definición de rutas y con el código 404 el cual sigue siendo el adecuado:
 
 ```json
 {
@@ -75,10 +75,58 @@ Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost
 
 ### Manejo de errores
 
-500 Message - Error
-Log Router (Morgan) and Logger (Winston)
+Ahora surge la siguiente pregunta, ¿cómo podemos controlar los errores que sucedan en las diferentes rutas?, express permite definir una función middleware con un signature un poco diferente a las anteriores, introducimos el siguiente código en el archivo `server/index.js`:
+
+```javascript
+...
+
+app.use( (err, req, res, next) => {
+  res.status(500);
+  res.json({
+    "error": `${err}`
+  });
+});
+
+module.exports = app;
+```
+
+Podemos ver varias cosas en el código anterior:
+
+1. El middleware que captura errores en express comienza por el parámetro de error abreviado como `err`
+2. Esta vez establecemos el código de error `500` que corresponde a un error en el servidor
+3. Estamos utilizando "Template Strings" de ES6 de Javascript para imprimir el error dentro de la cadena del mensaje de error
+
+Como no tenemos ningún error para probar el fragmento de código anterior modificaremos temporalmente el código donde definimos la ruta de la raíz de la siguiente forma:
+
+```javascript
+...
+app.get('/', (req, res, next) => {
+  next(new Error("Uppss"));
+});
+```
+
+Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost:3000/` obtendremos el mensaje error que establecimos en el "middleware" de manejo errores.
+
+```json
+{
+  "error": "Error: Uppss"
+}
+```
+
+Ahora cada vez que invoquemos un error en cualquier middleware tendremos uno que lo capture y procese. Para terminar cambiamos nuevamente la definición de la ruta raíz de la siguiente manera:
+
+```javascript
+app.get('/', (req, res, next) => {
+  res.json({
+    "message": "Welcome to the API"
+  });
+});
+```
+
+Nótese que ahora estamos devolviendo un archivo json, pues estamos creando un API.
+
+### Utilizando Morgan y Winston para los logs
 
 Mas información:
-* [POSTMAN](https://www.getpostman.com/)
 * [Morgan](https://www.npmjs.com/package/morgan)
 * [Winston](https://www.npmjs.com/package/winston)
