@@ -142,6 +142,6 @@ app.use("/api/v2", api);
 ...
 ```
 
-De esta manera nuestra API responda con la versión 2 con el prefijo `/api/v2` o `/api` y si se desea a la versión "legacy" (Versión 1) de nuestra API seria exclusivamente `/api/v1`.
+De esta manera nuestra API responde con la versión 2 con el prefijo `/api/v2` o `/api` y si se desea acceder a la versión "legacy" (Versión 1) de nuestra API sería exclusivamente con el prefijo `/api/v1`.
 
 [feature/04-using-router-and-routes - Versioning API - Git diff](https://github.com/gmoralesc/nodejs/commit/3e45c92972ccd34f0dd8b58d7764126ab8c61581)
