@@ -1,13 +1,4 @@
 --
-
-10. Setup Basic API in Server File with Route - _Route_
-11. Create a separate module for API - _app.use_ and _Router_
-12. Create a separate module for USERS
-12. Create a separate module for USERS Routes
-
---
-
-13. App versions -- copy v2 example
 14. Create a controller for USERS Routes
 15. REST Layout and Boilerplate controller routes
 16. Getting params and bodyparser - get/1 req.params.id , post/1 BODY PARSER req.body.id, url-www-encoded, json
