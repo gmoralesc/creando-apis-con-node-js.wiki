@@ -77,8 +77,24 @@ app.use("/api", api);
 ...
 ```
 
+[feature/04-using-router-and-routes - Setting an API mount point and basic router for users](https://github.com/gmoralesc/nodejs/commit/feaa521588a65e4ce52610680de8b4f99cc07f12)
+
 Hemos realizado unos cambios muy importantes, en cuanto a organización, responsabilidad y modularidad:
 
 1. Hemos creado un `Router` para manejar las rutas relacionadas con los `users` independientemente el prefijo que se vaya a utilizar
-2. Hemos "montado" en el prefijo `api` todas nuestras rutas creadas hasta al momento lo que permite facilmente cambiar el prefijo sin tener que modificar ninguna ruta.
+2. Hemos "montado" en el prefijo `api` todas nuestras rutas creadas hasta al momento lo que permite fácilmente cambiar el prefijo sin tener que modificar ninguna ruta.
 
+Ahora si vamos al navegador a la dirección `localhost:3000/api/users` deberemos obtener el siguiente resultado:
+
+```
+{
+  "message": "Get all Users"
+}
+```
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Setting an API mount point and basic router for users"
+```
