@@ -31,3 +31,4 @@
 2. [Utilizando Express](Utilizando-Express)
 3. [Middleware, manejo de errores y logs](Middleware,-manejo-de-errores-y-logs)
 4. [Utilizando el Router y Routes de Express](Utilizando-el-Router-y-Routes-de-Express)
+5. [Creando el layout del API](Creando-el-layout-del-API)
