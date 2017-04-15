@@ -68,7 +68,6 @@ Como podemos observar sobre una misma ruta podemos adjuntar diferentes verbos (G
 "use strict";
 
 const router = require("express").Router();
-const logger = require("winston");
 
 /*
  * /api/posts/     GET    - READ ALL
@@ -103,6 +102,8 @@ Y colocamos el siguiente contenido en el archivo creado previamente:
 
 ```javascript
 "use strict";
+
+const logger = require("winston");
 
 exports.all = (req, res, next) => {
     res.json({});
@@ -152,3 +153,11 @@ router.route("/:id")
 ...
 ```
 
+[feature/05-create-api-layout - Create API layout for Users - Git Diff](https://github.com/gmoralesc/nodejs/commit/ad711d01908f6294ef8346ebc60d936845c1b584)
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Create API layout for Users"
+```
