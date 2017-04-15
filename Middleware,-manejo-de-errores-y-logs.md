@@ -136,6 +136,55 @@ git commit -m "Add middleware for not found routes and errors"
 
 ### Utilizando Morgan y Winston para los logs
 
+Existen muchos paquetes de npm que son de mucha utilidad asi como express, entre ellos estan [Morgan](https://www.npmjs.com/package/morgan) y [Winston](https://www.npmjs.com/package/winston), el primero de estos nos ayuda a registrar el acceso a todas las rutas e imprimirlas por pantalla y el segundo nos permite utilizar un log personalizado para imprimir por pantalla e inclusive guardarlos en archivos.
+
+Procedemos a instalar las dependencias
+
+```
+npm install morgan winston --save
+```
+
+Y modificamos el archivo `server/index.js`:
+
+```
+"use strict";
+
+const express = require('express');
+const morgan = require('morgan');
+const logger = require('winston');
+
+const app = express();
+// Setup middleware
+app.use(morgan('common'));
+
+app.get('/', (req, res, next) => {
+  logger.info("Home page");
+  res.json({
+    "message": "Welcome to the API"
+  });
+});
+
+app.use( (req, res, next) => {
+  logger.info("Route not found");
+  res.status(404);
+  res.json({
+    "error": "Error. Route not found"
+  });
+});
+
+app.use( (err, req, res, next) => {
+  logger.error("Error");
+  res.status(500);
+  res.json({
+    "error": `${err}`
+  });
+});
+
+module.exports = app;
+```
+
+[feature/03-handle-errors-and-logs - Add route logger and cutsom log - Git Diff](https://github.com/gmoralesc/nodejs/commit/71a074afcc3e42870ac236989a96fe02bdd2f095)
+
 Mas información:
 * [Morgan](https://www.npmjs.com/package/morgan)
 * [Winston](https://www.npmjs.com/package/winston)
