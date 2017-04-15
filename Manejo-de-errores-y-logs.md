@@ -125,6 +125,15 @@ app.get('/', (req, res, next) => {
 
 Nótese que ahora estamos devolviendo un archivo json, pues estamos creando un API.
 
+Antes de continuar guardemos nuestro progreso
+
+```
+git add .
+git commit -m "Add middleware for not found routes and errors"
+```
+
+[feature/03-handle-errors-and-logs - Add middleware for not found routes and errors - Git Diff](https://github.com/gmoralesc/nodejs/commit/1e520e35eab94361b0ce87f760e7f7f8aa800bfb)
+
 ### Utilizando Morgan y Winston para los logs
 
 Mas información:
