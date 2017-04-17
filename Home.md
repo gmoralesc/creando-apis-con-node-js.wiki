@@ -25,12 +25,6 @@
 10. [Event loop](Event-loop)
 11. [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
 
-### Node JS y ES2015
-
-
-### Debugging Node JS
-
-
 ## Creando un API con Express
 
 1. [Crear un simple Web Server](Crear-un-simple-Web-Server)
