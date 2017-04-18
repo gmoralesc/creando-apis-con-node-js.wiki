@@ -29,4 +29,65 @@ Mas información
 
 ## Conectando MongoDB
 
+Antes de continuar vamos a crear una rama para trabajar:
+
+```
+git checkout -b feature/07-using-mongoose
+```
+
+Una vez mongodb esté ejecutándose en nuestras máquinas, podemos conectar _Node JS_ con la base de datos de mongoDB, para esto vamos a utilizar un paquete de npm muy famoso llamado "mongoose", procedemos a instalar nuestro paquete:
+
+```
+npm install mongoose --save
+```
+ 
+
+Vamos a necesitar un URL que nos indique a que base de datos debemos conectarnos, para esto vamos a añadirla en nuestra archivo de configuración (`server/config/index.js`):
+
+```javascript
+"use strict";
+
+const config = {
+    hostname: "127.0.0.1",
+    port: 3000,
+    db: {
+        url: "mongodb://localhost/nodejsblog"
+    }
+};
+
+module.exports = config;
+```
+
+Como podemos observar el protocolo de conexión será `mongodb` en nuestra máquina local `localhost` y el nombre de la base de datos será `nodejsblog`.
+
+Ahora en nuestro archivo del servidor (`server/index.js`) añadimos nuestro paquete, la configuración y nos conectamos:
+
+```javascript
+...
+
+const bodyParser = require('body-parser');
+const mongoose = require("mongoose");
+
+const config = require("./config")
+const api = require("./api/v1");
+
+// Connect to database
+mongoose.connect(config.db.url);
+
+const app = express();
+
+...
+```
+
+[feature/07-using-mongoose - Add mongoose and connect to database - Git Diff](https://github.com/gmoralesc/nodejs/commit/ab123c35ac2515baa2801b1f833cf90f25f2778b)
+
+Si `nodemon` se está ejecutando, guardamos el archivo y no vemos ningún error, entonces quiere decir que todo el proceso fue satisfactorio, de lo contrario debemos revisar que el "daemon" de mongodb se esté ejecutando y/o esté correctamente instalado.
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Add mongoose and connect to database"
+```
+
 * [Mongoose](https://www.npmjs.com/package/mongoose)
