@@ -90,4 +90,5 @@ git add .
 git commit -m "Add mongoose and connect to database"
 ```
 
+Mas información:
 * [Mongoose](https://www.npmjs.com/package/mongoose)
