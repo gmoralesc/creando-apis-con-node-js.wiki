@@ -122,7 +122,7 @@ exports.put = (req, res, next) => {
 ...
 ```
 
-```
+```javascript
 exports.delete = (req, res, next) => {
     const user = req.user;
     
