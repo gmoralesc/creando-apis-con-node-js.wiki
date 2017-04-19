@@ -36,3 +36,4 @@
 7. [Utilizando MongoDB](Utilizando-MongoDB)
 8. [Mongoose Schemas](Mongoose-Schemas)
 9. [Cambiando callbacks por Promesas](Cambiando-callbacks-por-Promesas)
+10. [Procesando parámetros comunes con middleware](Procesando-parametros-comunes-con-middleware)
