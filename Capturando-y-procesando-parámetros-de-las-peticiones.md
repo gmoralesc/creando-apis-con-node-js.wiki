@@ -18,7 +18,7 @@ Si observamos en nuestra consola de _nodemon_ _morgan_ se ha encargado de regist
 127.0.0.1 - - [15/Apr/2017:17:36:37 +0000] "GET /api/users/ HTTP/1.1" 200 62
 ```
 
-Modifiquemos la acción en el archivo `server/api/controllers/users.js` de obtener todos los usuarios para que devuelva un array con usuarios de prueba:
+Modifiquemos la acción en el archivo `server/api/v1/controllers/users.js` de obtener todos los usuarios para que devuelva un array con usuarios de prueba:
 
 ```javascript
 exports.all = (req, res, next) => {
