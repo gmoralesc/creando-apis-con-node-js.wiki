@@ -34,3 +34,4 @@
 5. [Creando el layout del API](Creando-el-layout-del-API)
 6. [Capturando y procesando parámetros de las peticiones](Capturando-y-procesando-parámetros-de-las-peticiones)
 7. [Utilizando MongoDB](Utilizando-MongoDB)
+8. [Mongoose Schemas](Mongoose-Schemas)
