@@ -29,7 +29,16 @@ const UserSchema = new Schema({
 module.exports = mongoose.model('user', UserSchema);
 ```
 
+[feature/07-using-mongoose - Add Schema for users - Git Diff](https://github.com/gmoralesc/nodejs/commit/a497b7c398e7824f258d65387ca3e2cb11ddceb1)
+
 Hemos creado un nuevo schema con las propiedades necesarios, definiendo a su vez el tipo y las propiedades, adicionalmente hemos definido una propiedad de `timestamps` que automáticamente creará las propiedades `createdAt` y `updatedAt` para actualizar las fechas en que estas operaciones se den respectivamente. Finalmente exportamos el modelo nombrado `user` basado en el Schema creado.
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Create Schema for users"
+```
 
 Mas información:
 * [Mongoose Schemas](http://mongoosejs.com/docs/guide.html)
@@ -63,6 +72,8 @@ exports.post = (req, res, next) => {
 
 ...
 ```
+
+[feature/07-using-mongoose - Create and read all users - Git Diff](https://github.com/gmoralesc/nodejs/commit/5ff376bd66efe2ad2e071307c45a05dcfe682b70)
 
 En el código anterior tenemos los siguientes pasos:
 
