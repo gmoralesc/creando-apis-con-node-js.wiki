@@ -1,4 +1,8 @@
-Hasta el momento los objetos se guardan y podemos leerlos de la base de datos sin problemas, pero si observamos la consola podremos ver que `mongoose` nos arroja el siguiente: `Deprecation Warning: Mongoose: mpromise (mongoose's default promise library) is deprecated, plug in your own promise library instead: http://mongoosejs.com/docs/promises.html`. Esto quiere decir que en versiones futuras de Mongoose debemos utilizar nuestra propia librería de Promesas o utilizar la libreria de Promesas global si esta disponible en la versión que estamos utilizando en el proyecto de _Node JS_. 
+Hasta el momento los objetos se guardan y podemos leerlos de la base de datos sin problemas, pero si observamos la consola podremos ver que `mongoose` nos arroja el siguiente: 
+
+`Deprecation Warning: Mongoose: mpromise (mongoose's default promise library) is deprecated, plug in your own promise library instead: http://mongoosejs.com/docs/promises.html`. 
+
+Esto quiere decir que en versiones futuras de Mongoose debemos utilizar nuestra propia librería de Promesas o utilizar la libreria de Promesas global si esta disponible en la versión que estamos utilizando en el proyecto de _Node JS_. 
 
 Tomaremos la primer opción, una librería muy recomendada es "Blue Bird", procedemos a instalarla como dependencia de nuestro proyecto:
 
