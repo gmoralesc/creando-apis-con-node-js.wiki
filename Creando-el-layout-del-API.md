@@ -9,11 +9,11 @@ Hasta el momento hemos organizado un poco mejor nuestra API, pero no es suficien
 Creamos el directorio y archivo correspondiente:
 
 ```
-mkdir -p server/api/routes
-touch server/api/routes/users.js
+mkdir -p server/api/v1/routes
+touch server/api/v1/routes/users.js
 ```
 
-Y copiamos el contenido de `server/api/index.js` a el nuevo archivo creado `server/api/routes/users.js` pero con un ligero cambio, reemplazar el punto de montaje de `/users` a `/`
+Y copiamos el contenido de `server/api/v1/index.js` a el nuevo archivo creado `server/api/v1/routes/users.js` pero con un ligero cambio, reemplazar el punto de montaje de `/users` a `/`
 
 ```javascript
 "use strict";
@@ -31,7 +31,7 @@ router.get("/", (req, res, next) => {
 module.exports = router;
 ```
 
-Ahora reescribimos nuestro archivo principal del API (`server/api/index.js`) y establecemos el punto de montaje para la ruta de `/users` 
+Ahora reescribimos nuestro archivo principal del API (`server/api/v1/index.js`) y establecemos el punto de montaje para la ruta de `/users` 
 
 ```javascript
 "use strict";
@@ -62,7 +62,7 @@ router.route("/")
 module.exports = router;
 ```
 
-Como podemos observar sobre una misma ruta podemos adjuntar diferentes verbos (GET y POST) y hemos reducido el "middleware" a su mínima expresión. A continuación establezcamos el layout del API para la entidad de `users`, sus respectivas y los verbos asociados, modificamos el archivo `server/api/routes/users.js`
+Como podemos observar sobre una misma ruta podemos adjuntar diferentes verbos (GET y POST) y hemos reducido el "middleware" a su mínima expresión. A continuación establezcamos el layout del API para la entidad de `users`, sus respectivas y los verbos asociados, modificamos el archivo `server/api/v1/routes/users.js`
 
 ```javascript
 "use strict";
@@ -94,8 +94,8 @@ Ahora nuestras rutas para la entidad `users` estan completan, pero nos falta un 
 Creamos el modulo:
 
 ```
-mkdir -p server/api/controllers/
-touch server/api/controllers/users.js
+mkdir -p server/api/v1/controllers/
+touch server/api/v1/controllers/users.js
 ```
 
 Y colocamos el siguiente contenido en el archivo creado previamente:
@@ -132,7 +132,7 @@ Podemos notar varias cosas:
 * Estamos utilizando "named exports" para exportar individualmente cada una de las acciones
 * Estamos dejando una respuesta genérica en cada acción que es un objeto JSON vacío.  
 
-Finalmente modificamos las siguientes líneas el archivo de montaje de las rutas de la entidad `users` (`server/api/routes/users.js`) asociando cada acción de nuestro controlador al respectivo, e inclusive si fuese el caso pudiéramos utilizar la misma acción para diferentes verbos en diferentes rutas: 
+Finalmente modificamos las siguientes líneas el archivo de montaje de las rutas de la entidad `users` (`server/api/v1/routes/users.js`) asociando cada acción de nuestro controlador al respectivo, e inclusive si fuese el caso pudiéramos utilizar la misma acción para diferentes verbos en diferentes rutas: 
 
 ```javascript
 ...
@@ -166,17 +166,18 @@ De las misma manera duplicamos este layout para nuestras otras dos entidades: `p
 
 ```
 api/
-  controllers/
-    categories.js
-    posts.js
-    users.js
-  routes/
-    categories.js
-    posts.js
-    users.js
+  v1/
+    controllers/
+      categories.js
+      posts.js
+      users.js
+    routes/
+      categories.js
+      posts.js
+      users.js
 ```
 
-Finalmente editamos el archivo de montaje de nuestro API (`server/api/index.js`) de la siguiente manera:
+Finalmente editamos el archivo de montaje de nuestro API (`server/api/v1/index.js`) de la siguiente manera:
 
 ```javascript
 "use strict";
