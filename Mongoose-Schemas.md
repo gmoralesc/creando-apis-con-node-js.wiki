@@ -74,6 +74,8 @@ En el código anterior tenemos los siguientes pasos:
 
 ### Leyendo objetos de la base de datos
 
+Modificamos ahora la función de `all` en nuestro controlador para obtener todos los usuarios guardados en la base de datos:
+
 ```javascript
 exports.all = (req, res, next) => {
     User.find( (err, users) => {
@@ -84,4 +86,13 @@ exports.all = (req, res, next) => {
         }
     });
 };
+```
+
+Esta vez utilizamos la función `find`.
+
+Antes de continuar guardamos nuestro progreso:
+
+```
+git add .
+git commit -m "Create and read all users"
 ```
