@@ -59,4 +59,8 @@ exports.post = (req, res, next) => {
 ...
 ```
 
+Podemos observar un cambio sustancial en el patrón como escribimos las respuestas de las funciones de `mongoose` ya que son promesas y en caso de que la promesa se resuelva (fullfiled) este ingresará automáticamente a la sentencia de `then` por el contrario si la promesa no se resuelve (rejected) ingresará a la sentencia de `catch`. En esencia es lo mismo pero es una manera más sencilla y estandarizada de escribir la respuesta con el patrón de promesas.
 
+Mas información:
+* [Promises/A+ conformant promises](https://promisesaplus.com/)
+* [Mongoose Promises](http://mongoosejs.com/docs/promises.html)
