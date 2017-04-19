@@ -69,7 +69,20 @@ En el código anterior tenemos los siguientes pasos:
 
 1. Creamos nuestro nuevo objeto a partir del "payload" que recibimos en la petición (req); una cosa a tener en cuenta es el saneamiento de los datos antes de pasarlos directamente a la base de datos, lo cual veremos mas adelante. 
 
-2. Invocamos la función `save`, la cual tiene un "callback" que tiene como "signature" el primer argumento el objeto de error (así como los métodos de _Node JS_) y luego el argumento `user` que recibimos el objeto creado de la base de datos, es importante resaltar que este "callback" es un metodo asincronico.
+2. Invocamos la función `save`, la cual tiene un "callback" que tiene como "signature" el primer argumento el objeto de error (así como los métodos de _Node JS_) y luego el argumento `user` que recibimos el objeto creado de la base de datos, es importante resaltar que este "callback" es un método asíncrono.
 
 3. En el momento que se realice el llamado del callback lo primero que se comprueba si hay algún error, si es así llamamos a la función `next` con el error recibido. Si no devolvemos en el objeto de respuesta el usuario creado.
 
+### Leyendo objetos de la base de datos
+
+```javascript
+exports.all = (req, res, next) => {
+    User.find( (err, users) => {
+        if (err) {
+            next(new Error(err));
+        }else{
+            res.json(users);
+        }
+    });
+};
+```
