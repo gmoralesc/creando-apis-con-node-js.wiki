@@ -35,7 +35,7 @@ server.listen(port, hostname, () => {
 });
 ```
 
-* [Simple Web Server](https://nodejs.org/dist/latest-v6.x/docs/api/synopsis.html#synopsis_example)
+* [Simple Web Server](https://nodejs.org/dist/latest-v6.x/docs/api/synopsis.html#synopsis_example){:target="_blank"}
 
 Para ejecutarlo utilizamos la siguiente línea de comando:
 
@@ -60,4 +60,4 @@ git commit -m "Create a simple Web Server"
 
 Mas información:
 
-* [HTTP](https://nodejs.org/dist/latest-v6.x/docs/api/http.html)
+* [HTTP](https://nodejs.org/dist/latest-v6.x/docs/api/http.html){:target="_blank"}
