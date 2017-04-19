@@ -2,8 +2,7 @@ Mongoose tiene muchas utilidades, una de las más importantes son los "Schemas" 
 
 ```
 mkdir -p /server/api/v1/schemas
-touch server/
-api/v1/schemas/users.js
+touch server/api/v1/schemas/users.js
 ```
 
 Colocamos el siguiente contenido dentro del archivo creado:
