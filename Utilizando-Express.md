@@ -33,7 +33,7 @@ app.listen(port, hostname, () => {
   console.log(`Server running at http://${hostname}:${port}/`);
 });
 ```
-[02-using-express - Add express - Git diff](https://github.com/gmoralesc/nodejs/commit/5f313bb35e277ad0a68043f583657f9e312ef59c {:target="_blank"})
+[02-using-express - Add express - Git diff](https://github.com/gmoralesc/nodejs/commit/5f313bb35e277ad0a68043f583657f9e312ef59c)
 
 Si el servidor se está ejecutando lo detenemos con `CTRL+C`, lo ejecutamos nuevamente `npm start` y navegamos en la dirección `http://localhost:3000`.
 
@@ -63,7 +63,7 @@ Luego modificamos la sección de `scripts` del archivo `package.json` de la sigu
     "test": "echo \"Error: no test specified\" && exit 1"
   },
 ```
-[02-using-express - Add nodemon and dev script - Git diff](https://github.com/gmoralesc/nodejs/commit/7e9a45faef0bb80ecf71bb299306bcfc048c1f83){:target="_blank"}
+[02-using-express - Add nodemon and dev script - Git diff](https://github.com/gmoralesc/nodejs/commit/7e9a45faef0bb80ecf71bb299306bcfc048c1f83)
 
 Si el servidor se está ejecutando lo detenemos con `CTRL+C`, pero esta vez lo ejecutamos con `npm run dev` y navegamos en la dirección `http://localhost:3000`.
 
@@ -129,7 +129,7 @@ app.listen(config.port, config.hostname, () => {
 });
 ```
 
-[02-using-express - Organizing the app - Git Diff](https://github.com/gmoralesc/nodejs/commit/9029d7e1013e05673217bf3303ce21f3d8c9b520){:target="_blank"}
+[02-using-express - Organizing the app - Git Diff](https://github.com/gmoralesc/nodejs/commit/9029d7e1013e05673217bf3303ce21f3d8c9b520)
 
 Si visitamos nuevamente el navegador en la dirección `http://localhost:3000` todo debe estar funcionando sin ningún problema.
 
@@ -141,5 +141,5 @@ git commit -m "Organizing the app"
 ```
 
 Mas información:
-* [Express JS](http://expressjs.com/){:target="_blank"}
-* [Nodemon](https://www.npmjs.com/package/nodemon){:target="_blank"}
+* [Express JS](http://expressjs.com/)
+* [Nodemon](https://www.npmjs.com/package/nodemon)
