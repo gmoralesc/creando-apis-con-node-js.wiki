@@ -173,3 +173,6 @@ Si navegamos entre las rutas podremos ver los diferentes mensajes de consola que
 Mas información:
 * [Morgan](https://www.npmjs.com/package/morgan)
 * [Winston](https://www.npmjs.com/package/winston)
+
+***
+Siguiente: [Ejercicio 1 - Invocación de errores](Ejercicio-1---Invocación-de-errores)
