@@ -73,3 +73,6 @@ git commit -m "Add bluebird and use promise pattern"
 Mas información:
 * [Promises/A+ conformant promises](https://promisesaplus.com/)
 * [Mongoose Promises](http://mongoosejs.com/docs/promises.html)
+
+***
+Siguiente: [Procesando parámetros comunes con middleware](Procesando-parametros-comunes-con-middleware)
