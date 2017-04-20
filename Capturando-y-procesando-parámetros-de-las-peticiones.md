@@ -183,3 +183,6 @@ git commit -m "Handling params from request"
 
 Mas información:
 * [body-parser](https://www.npmjs.com/package/body-parser)
+
+***
+Siguiente: [Ejercicio 2 - Layout API para Posts y Categories](Ejercicio-2---Layout-API-para-Posts-y-Categories)
