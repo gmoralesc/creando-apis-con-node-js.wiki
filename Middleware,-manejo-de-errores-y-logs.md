@@ -96,23 +96,6 @@ Podemos ver varias cosas en el código anterior:
 2. Esta vez establecemos el código de error `500` que corresponde a un error en el servidor
 3. Estamos utilizando "Template Strings" de ES6 de Javascript para imprimir el error dentro de la cadena del mensaje de error
 
-Como no tenemos ningún error para probar el fragmento de código anterior modificaremos temporalmente el código donde definimos la ruta de la raíz de la siguiente forma:
-
-```javascript
-...
-app.get('/', (req, res, next) => {
-  next(new Error("Uppss"));
-});
-```
-
-Ahora si vamos nuevamente al navegador e invocamos nuevamente la ruta `localhost:3000/` obtendremos el mensaje error que establecimos en el "middleware" de manejo errores.
-
-```json
-{
-  "error": "Error: Uppss"
-}
-```
-
 Ahora cada vez que invoquemos un error en cualquier middleware tendremos uno que lo capture y procese. Para terminar cambiamos nuevamente la definición de la ruta raíz de la siguiente manera:
 
 ```javascript
