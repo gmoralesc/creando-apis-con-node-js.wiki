@@ -203,3 +203,6 @@ Antes de continuar guardamos nuestro progreso:
 git add .
 git commit -m "Create API layout for Categories and Posts"
 ```
+
+***
+Siguiente: [Capturando y procesando parámetros de las peticiones](Capturando-y-procesando-parámetros-de-las-peticiones)
