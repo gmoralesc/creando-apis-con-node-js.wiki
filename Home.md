@@ -32,7 +32,7 @@
 1. [Crear un simple Web Server](Crear-un-simple-Web-Server)
 2. [Utilizando Express](Utilizando-Express)
 3. [Middleware, manejo de errores y logs](Middleware,-manejo-de-errores-y-logs)
-4. [Ejercicio 1 - Invocación de errores](Ejercicio-1---Invocacion-de-errores)
+4. [Ejercicio 1 - Invocación de errores](Ejercicio-1---Invocación-de-errores)
 
 ### Router y routes en Express
 
