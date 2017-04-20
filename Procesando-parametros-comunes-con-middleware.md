@@ -195,3 +195,5 @@ git commit -m "Process id param and update CRUD for users"
 Mas información:
 * [Lodash](https://lodash.com/)
 
+***
+Siguiente: [Ejercicio 3 - CRUD para Posts y Categories](Ejercicio-3---CRUD-para-Posts-y-Categories)
