@@ -143,3 +143,6 @@ git commit -m "Organizing the app"
 Mas información:
 * [Express JS](http://expressjs.com/)
 * [Nodemon](https://www.npmjs.com/package/nodemon)
+
+***
+Siguiente: [Middleware, manejo de errores y logs](Middleware,-manejo-de-errores-y-logs)
