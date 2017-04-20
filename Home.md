@@ -21,9 +21,9 @@
 
 ### Events
 
-9. [Blocking vs Non-blocking code](Blocking-vs-Non-blocking-code)
-10. [Event loop](Event-loop)
-11. [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
+11. [Blocking vs Non-blocking code](Blocking-vs-Non-blocking-code)
+12. [Event loop](Event-loop)
+13. [Ejercicio 4 - Interactive IMC Calculator](Ejercicio-4---Interactive-IMC-Calculator)
 
 ## Creando un API con Express
 
