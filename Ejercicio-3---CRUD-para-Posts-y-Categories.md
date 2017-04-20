@@ -7,7 +7,7 @@
 * Posts: title, description, timestamps
 * Categories: name, timestamps
 
-3. Guardar el progreso con el siguiente mensaje de commit: "CRUD for Posts and Users"
+3. Guardar el progreso con el siguiente mensaje de commit: "CRUD for Posts and Categories"
 
 4. Crear un "Pull request" a la rama "master".
 
