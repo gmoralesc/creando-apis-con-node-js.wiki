@@ -155,3 +155,6 @@ git commit -m "Versioning API"
 
 Mas información:
 * [Express Routing](http://expressjs.com/es/guide/routing.html)
+
+***
+Siguiente: [Creando el layout del API](Creando-el-layout-del-API)
