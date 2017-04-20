@@ -1,7 +1,7 @@
 Comenzaremos creando un servidor Web sencillo, pero antes debemos clonar nuestro repositorio base en un directorio en el sistema:
 
 ```
-git clone https://github.com/gmoralesc/nodejs
+git clone https://github.com/gmoralesc/nodejs --branch develop
 ```
 
 Luego ingresamos en el directorio:
