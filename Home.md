@@ -36,16 +36,16 @@
 
 ### Router y routes en Express
 
-4. [Utilizando el Router y Routes de Express](Utilizando-el-Router-y-Routes-de-Express)
-5. [Creando el layout del API](Creando-el-layout-del-API)
-6. [Capturando y procesando parámetros de las peticiones](Capturando-y-procesando-parámetros-de-las-peticiones)
-7. [Ejercicio 2 - Layout API para Posts y Categories](Ejercicio-2---Layout-API-para-Posts-y-Categories)
+5. [Utilizando el Router y Routes de Express](Utilizando-el-Router-y-Routes-de-Express)
+6. [Creando el layout del API](Creando-el-layout-del-API)
+7. [Capturando y procesando parámetros de las peticiones](Capturando-y-procesando-parámetros-de-las-peticiones)
+8. [Ejercicio 2 - Layout API para Posts y Categories](Ejercicio-2---Layout-API-para-Posts-y-Categories)
 
 ### Persistencia de datos con MongoDB
 
-8. [Utilizando MongoDB](Utilizando-MongoDB)
-8. [Mongoose Schemas](Mongoose-Schemas)
-9. [Cambiando callbacks por Promesas](Cambiando-callbacks-por-Promesas)
-10. [Procesando parámetros comunes con middleware](Procesando-parametros-comunes-con-middleware)
-11. [Ejercicio 3 - CRUD para Posts y Categories](Ejercicio-3---CRUD-para-Posts-y-Categories)
+9. [Utilizando MongoDB](Utilizando-MongoDB)
+10. [Mongoose Schemas](Mongoose-Schemas)
+11. [Cambiando callbacks por Promesas](Cambiando-callbacks-por-Promesas)
+12. [Procesando parámetros comunes con middleware](Procesando-parametros-comunes-con-middleware)
+13. [Ejercicio 3 - CRUD para Posts y Categories](Ejercicio-3---CRUD-para-Posts-y-Categories)
 
