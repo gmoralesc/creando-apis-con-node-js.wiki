@@ -17,7 +17,9 @@ api/
 
 2. Editar el archivo de montaje de nuestro API (`server/api/v1/index.js`) para que todas las rutas queden relacionadas.
 
-3. Guardar el progreso con el siguiente mensaje de commit: "Create API layout for Categories and Posts" y crear un "Pull requests" a la rama "master".
+3. Guardar el progreso con el siguiente mensaje de commit: "Create API layout for Categories and Posts"
+
+4. Crear un "Pull requests" a la rama "master".
 
 ## Recomendaciones
 
