@@ -1,4 +1,4 @@
-Express es un módulo con un nivel de popularidad muy alto e inclusive [Node JS lo adoptó Express](https://nodejs.org/en/blog/announcements/foundation-express-news/) dentro de su ecosistema, según la definición en su [página Web](http://expressjs.com/): "Con miles de métodos de programa de utilidad HTTP y middleware a su disposición, la creación de una API sólida es rápida y sencilla.", por lo tanto es un candidato muy bueno para crear una API.
+Express es un módulo con un nivel de popularidad muy alto e inclusive [Node JS adoptó Express](https://nodejs.org/en/blog/announcements/foundation-express-news/) dentro de su ecosistema, según la definición en su [página Web](http://expressjs.com/): "Con miles de métodos de programa de utilidad HTTP y middleware a su disposición, la creación de una API sólida es rápida y sencilla.", por lo tanto es un candidato muy bueno para crear una API.
 
 ### Añadiendo Express
 
