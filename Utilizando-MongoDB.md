@@ -2,7 +2,7 @@ MongoDB es una muy buena base de datos NoSQL que ha tomado gran popularidad y se
 
 ### Instalar MongoDB
 
-En la [página oficial de MongoDB] están todas las instrucciones para su instalación dependiendo del sistema operativo, una vez terminado el proceso verificamos en la consola si fue instalando correctamente, para lo cual abrimos una nueva sesión de terminal (Con esta serian 3) y ejecutamos el siguiente comando:
+En la [página oficial de MongoDB](https://www.mongodb.com/) están todas las instrucciones para su instalación dependiendo del sistema operativo, una vez terminado el proceso verificamos en la consola si fue instalando correctamente, para lo cual abrimos una nueva sesión de terminal (Con esta serian 3) y ejecutamos el siguiente comando:
 
 ```
 mongod
