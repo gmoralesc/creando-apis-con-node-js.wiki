@@ -106,8 +106,7 @@ Es normal que un API tenga diferentes versiones en el tiempo, pero con los cambi
 ```
 mkdir -p server/api/v1
 mv server/api/index.js server/api/v1/index.js
-`
-``
+```
 
 Finalmente cambiamos el punto de montaje de nuestra API en el archivo `server/index.js`, modificando las siguientes lineas
 
