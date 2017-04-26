@@ -126,6 +126,13 @@ Un ejemplo de la salida de obtener un post podria ser algo como:
 }
 ```
 
+Antes de continuar guardamos nuestro progreso
+
+```
+git add .
+git commit - "Add author and categories properties for Posts"
+```
+
 Mas información:
 
 * [Mongoose Populate](http://mongoosejs.com/docs/populate.html)
