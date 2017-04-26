@@ -47,7 +47,7 @@ Aqui surgen varias preguntas:
 1. ¿Que pasa si enviamos un ObjectId invalido? Pues obtendremos un error pues el tipo no es válido.
 2. ¿Que pasa si enviamos un ObjectId que no existe? Permitirá crear el documento en la colección pero a la hora de traer la información, por ejemplo del autor tendrá el valor de `null`.
 
-Para traer la información modificamos las acciones de `all` y el middleware que nos encuentra un post de la siguiente manera:
+Para traer la información modificamos las acciones de `all` y el middleware (en el archivo `server/api/v1/controllers/posts.js`) que nos encuentra un `post` de la siguiente manera:
 
 ```javascript
 
@@ -97,8 +97,8 @@ Un ejemplo de la salida de obtener un post podria ser algo como:
   "_id": "5900c868c7a0667aadb3b927",
   "updatedAt": "2017-04-26T16:18:48.162Z",
   "createdAt": "2017-04-26T16:18:48.162Z",
-  "title": "Vue JS",
-  "description": "New hype",
+  "title": "Node JS News",
+  "description": "Updated everyday",
   "author": {
     "_id": "58f6c3f5fae92a193420b0c9",
     "updatedAt": "2017-04-19T01:57:09.490Z",
@@ -118,7 +118,9 @@ Un ejemplo de la salida de obtener un post podria ser algo como:
     },
     {
       "_id": "5900c74f9d658bf8cc2b972d",
-      "name": "Category 2"
+      "name": "Category 2",
+      "updatedAt": "2017-04-20T02:44:31.444Z",
+      "createdAt": "2017-04-20T02:44:31.444Z",
     }
   ]
 }
