@@ -26,7 +26,7 @@ const UserSchema = new Schema({
     timestamps: true
 });
 
-module.exports = mongoose.model('user', UserSchema);
+module.exports = mongoose.model("user", UserSchema);
 ```
 
 [feature/07-using-mongoose - Add Schema for users - Git Diff](https://github.com/gmoralesc/nodejs/commit/a497b7c398e7824f258d65387ca3e2cb11ddceb1)
