@@ -126,6 +126,8 @@ Un ejemplo de la salida de obtener un post podria ser algo como:
 }
 ```
 
+[feature/07-using-mongoose - Add author and categories properties for Posts - Git Diff](https://github.com/gmoralesc/nodejs/commit/c66766bcc316e19bc53aaa09098147b39e13596c)
+
 Antes de continuar guardamos nuestro progreso
 
 ```
