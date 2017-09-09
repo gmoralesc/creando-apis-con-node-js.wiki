@@ -1,4 +1,4 @@
-## Creando API con Node JS
+## Creando APIs con Node JS
 
 ### Iniciando con Express
 
